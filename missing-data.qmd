@@ -143,7 +143,7 @@ mi_mice <- mice::mice(
 ```{r}
 future::plan(
   multisession,
-  workers = numCores)
+  workers = num_cores)
 
 mi_parallel_mice <- mice::mice(
   as.data.frame(mydata_long),
