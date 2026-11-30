@@ -19,7 +19,7 @@ Steps:
 
 1. Install [`R`](https://cran.r-project.org)
 1. Install [Positron](https://positron.posit.co) or [`RStudio`](https://posit.co/download/rstudio-desktop/)
-1. Open [Positron](https://positron.posit.co) or `RStudio` and run the following code to install the necessary `R` packages:
+1. Open `Positron` or `RStudio` and run the following code to install the necessary `R` packages:
 
     ```r
     install.packages(c(
@@ -30,7 +30,7 @@ Steps:
 1. Download the [GitHub repository for the workshop](https://github.com/isaactpetersen/ldaWorkshop-CSSI2027)—either by cloning the repository or by downloading the `.zip` file of the repository.
     - If you have [GitHub Desktop](https://desktop.github.com/download/), you can clone [the repository](https://github.com/isaactpetersen/ldaWorkshop-CSSI2027) by going to [the repository](https://github.com/isaactpetersen/ldaWorkshop-CSSI2027), clicking the green "Code" button, and then "Open With GitHub Desktop"; then follow the steps in [GitHub Desktop](https://desktop.github.com/download/) to clone the repository.
     - If you do not have [GitHub Desktop](https://desktop.github.com/download/), you can download the files in the repository by going to [the repository](https://github.com/isaactpetersen/ldaWorkshop-CSSI2027), clicking the green "Code" button, and then "Download ZIP"; once the `.zip` file finishes downloading, unzip the downloaded `.zip` file onto your computer.
-1. Open the following repository files in [Positron](https://positron.posit.co) or `RStudio`:
+1. Open the following repository files in `Positron` or `RStudio`:
     - `data-manipulation.qmd`
     - `data-visualization.qmd`
     - `mixed-effects-models.qmd`
