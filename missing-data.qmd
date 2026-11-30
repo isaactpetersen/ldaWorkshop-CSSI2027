@@ -23,6 +23,8 @@ library("lavaan")
 library("lavaan.mi")
 library("psych")
 library("parallelly")
+library("future")
+library("future.apply")
 library("tidyverse")
 ```
 
@@ -86,8 +88,8 @@ num_true_cores <- parallelly::availableCores(logical = FALSE)
 ```{r}
 #| eval: false
 
-num_cores <- parallelly::availableCores() - 1
-num_true_cores <- parallelly::availableCores(logical = FALSE) - 1
+num_cores <- parallelly::availableCores(omit = 1)
+num_true_cores <- parallelly::availableCores(logical = FALSE, omit = 1)
 ```
 
 ### Specifying the Imputation Method
@@ -147,15 +149,22 @@ mi_mice <- mice::mice(
 ### Parallel Processing
 
 ```{r}
-mi_parallel_mice <- mice::futuremice(
+future::plan(
+  multisession,
+  workers = numCores)
+
+mi_parallel_mice <- mice::mice(
   as.data.frame(mydata_long),
   method = imputationMethods,
   predictorMatrix = predictorMatrix,
   m = numImputations,
   maxit = 5, # generally use 100 maximum iterations; this example uses 5 for speed
-  parallelseed = 52242,
-  n.core = num_cores,
-  packages = "miceadds")
+  seed = 52242,
+  future = TRUE)
+
+mi_parallel_mice$future[c("plan", "workers")]
+
+future::plan(multisession)
 ```
 
 ## Imputation Diagnostics
