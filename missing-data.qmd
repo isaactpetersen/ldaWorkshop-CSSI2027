@@ -46,15 +46,7 @@ You can include cases with missingness on predictors by specifying `fixed_x = FA
 ## Describe Missing Data
 
 ```{r}
-#| eval: false
-
 psych::describe(mydata_long)
-```
-
-```{r}
-#| echo: false
-
-rmarkdown::paged_table(psych::describe(mydata_long))
 ```
 
 ```{r}
