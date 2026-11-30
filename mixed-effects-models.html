@@ -391,14 +391,14 @@ Number of obs: 931, groups:  ID, 250
 
 Fixed effects:
                                  Estimate Std. Error        df t value
-(Intercept)                      17.52934    1.36182 532.76805  12.872
-sexFactormale                    -1.88370    2.02693 535.62207  -0.929
-ageCentered                       1.79858    0.71361 476.29718   2.520
-sleep                            -0.86981    0.16355 505.61680  -5.318
-sexFactormale:ageCentered        -2.52264    1.08549 493.04238  -2.324
-ageCentered:sleep                -0.10633    0.08654 466.35616  -1.229
-sexFactormale:sleep              -0.04683    0.24585 508.01056  -0.191
-sexFactormale:ageCentered:sleep   0.10563    0.13247 482.46640   0.797
+(Intercept)                      17.52934    1.36182 532.76794  12.872
+sexFactormale                    -1.88370    2.02693 535.62198  -0.929
+ageCentered                       1.79858    0.71361 476.29723   2.520
+sleep                            -0.86981    0.16355 505.61673  -5.318
+sexFactormale:ageCentered        -2.52264    1.08549 493.04237  -2.324
+ageCentered:sleep                -0.10633    0.08654 466.35621  -1.229
+sexFactormale:sleep              -0.04683    0.24585 508.01049  -0.191
+sexFactormale:ageCentered:sleep   0.10563    0.13247 482.46639   0.797
                                             Pr(&gt;|t|)    
 (Intercept)                     &lt; 0.0000000000000002 ***
 sexFactormale                                 0.3531    
@@ -654,18 +654,18 @@ Number of obs: 931, groups:  ID, 250
 
 Fixed effects:
                                         Estimate Std. Error        df t value
-(Intercept)                             17.21489    1.39365 606.93322  12.352
-sexFactormale                           -0.87170    2.06548 605.43014  -0.422
-ageCentered                              1.96233    1.69142 578.56873   1.160
-ageCenteredSquared                      -0.09582    0.52663 488.62087  -0.182
-sleep                                   -0.76115    0.16713 574.77856  -4.554
-sexFactormale:ageCentered               -7.72049    2.53109 579.67774  -3.050
-sexFactormale:ageCenteredSquared         1.83789    0.80054 497.69539   2.296
-ageCentered:sleep                       -0.35167    0.20756 571.64643  -1.694
-ageCenteredSquared:sleep                 0.08849    0.06493 488.72438   1.363
-sexFactormale:sleep                     -0.17418    0.25079 572.16459  -0.695
-sexFactormale:ageCentered:sleep          0.75518    0.31258 576.74511   2.416
-sexFactormale:ageCenteredSquared:sleep  -0.22759    0.09916 500.05445  -2.295
+(Intercept)                             17.21489    1.39365 606.93332  12.352
+sexFactormale                           -0.87170    2.06548 605.43039  -0.422
+ageCentered                              1.96233    1.69142 578.57164   1.160
+ageCenteredSquared                      -0.09582    0.52663 488.62278  -0.182
+sleep                                   -0.76115    0.16713 574.77880  -4.554
+sexFactormale:ageCentered               -7.72049    2.53109 579.67894  -3.050
+sexFactormale:ageCenteredSquared         1.83789    0.80054 497.69616   2.296
+ageCentered:sleep                       -0.35167    0.20756 571.64931  -1.694
+ageCenteredSquared:sleep                 0.08849    0.06493 488.72626   1.363
+sexFactormale:sleep                     -0.17418    0.25079 572.16489  -0.695
+sexFactormale:ageCentered:sleep          0.75518    0.31258 576.74630   2.416
+sexFactormale:ageCenteredSquared:sleep  -0.22759    0.09916 500.05520  -2.295
                                                    Pr(&gt;|t|)    
 (Intercept)                            &lt; 0.0000000000000002 ***
 sexFactormale                                       0.67315    
@@ -1010,13 +1010,13 @@ StdDev: 3.985657 3.985657
 
  Formula: ~Xr.1 - 1 | g.1 %in% g.0 %in% g
  Structure: pdTens
-           Xr.11    Xr.12    Xr.13    Xr.14    Xr.15    Xr.16    Xr.17    Xr.18
-StdDev: 44676.24 22008.75 16681.07 41577.25 41445.25 14733.84 14357.13 3310.442
+           Xr.11    Xr.12    Xr.13    Xr.14    Xr.15   Xr.16    Xr.17    Xr.18
+StdDev: 44634.26 21987.37 16664.34 41538.59 41406.73 14720.1 14343.78 3307.123
 
  Formula: ~Xr.2 - 1 | g.2 %in% g.1 %in% g.0 %in% g
  Structure: pdTens
            Xr.21    Xr.22    Xr.23    Xr.24    Xr.25    Xr.26    Xr.27    Xr.28
-StdDev: 55552.72 55552.72 55552.72 11024.72 4.804364 11024.72 1.664289 11024.72
+StdDev: 55507.83 55507.83 55507.83 11015.81 4.804364 11015.81 1.664289 11015.81
 
  Formula: ~1 + ageCentered | ID %in% g.2 %in% g.1 %in% g.0 %in% g
  Structure: General positive-definite, Log-Cholesky parametrization
@@ -1066,13 +1066,13 @@ StdDev: 3.985657 3.985657
 
  Formula: ~Xr.1 - 1 | g.1 %in% g.0 %in% g
  Structure: pdTens
-           Xr.11    Xr.12    Xr.13    Xr.14    Xr.15    Xr.16    Xr.17    Xr.18
-StdDev: 44676.24 22008.75 16681.07 41577.25 41445.25 14733.84 14357.13 3310.442
+           Xr.11    Xr.12    Xr.13    Xr.14    Xr.15   Xr.16    Xr.17    Xr.18
+StdDev: 44634.26 21987.37 16664.34 41538.59 41406.73 14720.1 14343.78 3307.123
 
  Formula: ~Xr.2 - 1 | g.2 %in% g.1 %in% g.0 %in% g
  Structure: pdTens
            Xr.21    Xr.22    Xr.23    Xr.24    Xr.25    Xr.26    Xr.27    Xr.28
-StdDev: 55552.72 55552.72 55552.72 11024.72 4.804364 11024.72 1.664289 11024.72
+StdDev: 55507.83 55507.83 55507.83 11015.81 4.804364 11015.81 1.664289 11015.81
 
  Formula: ~1 + ageCentered | ID %in% g.2 %in% g.1 %in% g.0 %in% g
  Structure: General positive-definite, Log-Cholesky parametrization
@@ -1225,15 +1225,15 @@ StdDev: 0.6029762 0.6029762
 
  Formula: ~Xr.1 - 1 | g.1 %in% g.0 %in% g
  Structure: pdTens
-           Xr.11    Xr.12    Xr.13    Xr.14    Xr.15    Xr.16    Xr.17    Xr.18
-StdDev: 13794.46 5758.574 3425.589 13379.64 13362.35 4678.534 4628.878 679.8255
+           Xr.11    Xr.12    Xr.13    Xr.14    Xr.15   Xr.16   Xr.17    Xr.18
+StdDev: 13785.35 5754.721 3423.231 13370.82 13353.55 4675.45 4625.83 679.3577
 
  Formula: ~Xr.2 - 1 | g.2 %in% g.1 %in% g.0 %in% g
  Structure: pdTens
            Xr.21    Xr.22    Xr.23    Xr.24     Xr.25    Xr.26     Xr.27
-StdDev: 20228.57 20228.57 20228.57 4014.462 0.7268384 4014.462 0.2517855
+StdDev: 20216.91 20216.91 20216.91 4012.148 0.7268383 4012.148 0.2517855
            Xr.28
-StdDev: 4014.462
+StdDev: 4012.148
 
  Formula: ~1 + scale(ageCentered) | ID %in% g.2 %in% g.1 %in% g.0 %in% g
  Structure: General positive-definite, Log-Cholesky parametrization
@@ -1283,15 +1283,15 @@ StdDev: 0.6029762 0.6029762
 
  Formula: ~Xr.1 - 1 | g.1 %in% g.0 %in% g
  Structure: pdTens
-           Xr.11    Xr.12    Xr.13    Xr.14    Xr.15    Xr.16    Xr.17    Xr.18
-StdDev: 13794.46 5758.574 3425.589 13379.64 13362.35 4678.534 4628.878 679.8255
+           Xr.11    Xr.12    Xr.13    Xr.14    Xr.15   Xr.16   Xr.17    Xr.18
+StdDev: 13785.35 5754.721 3423.231 13370.82 13353.55 4675.45 4625.83 679.3577
 
  Formula: ~Xr.2 - 1 | g.2 %in% g.1 %in% g.0 %in% g
  Structure: pdTens
            Xr.21    Xr.22    Xr.23    Xr.24     Xr.25    Xr.26     Xr.27
-StdDev: 20228.57 20228.57 20228.57 4014.462 0.7268384 4014.462 0.2517855
+StdDev: 20216.91 20216.91 20216.91 4012.148 0.7268383 4012.148 0.2517855
            Xr.28
-StdDev: 4014.462
+StdDev: 4012.148
 
  Formula: ~1 + scale(ageCentered) | ID %in% g.2 %in% g.1 %in% g.0 %in% g
  Structure: General positive-definite, Log-Cholesky parametrization
@@ -1387,8 +1387,8 @@ scale(depression) ~ sexFactor + scale(sleep) + sexFactor:scale(sleep) +
 
 Parametric coefficients:
                            Estimate Std. Error t value            Pr(&gt;|t|)    
-(Intercept)                 0.30653    0.06975   4.395 0.00001237988590537 ***
-sexFactormale              -0.69949    0.10517  -6.651 0.00000000004986163 ***
+(Intercept)                 0.30653    0.06975   4.395 0.00001237988605093 ***
+sexFactormale              -0.69949    0.10517  -6.651 0.00000000004986165 ***
 scale(sleep)               -0.16809    0.02075  -8.101 0.00000000000000172 ***
 sexFactormale:scale(sleep)  0.02695    0.03160   0.853               0.394    
 ---
@@ -1747,28 +1747,28 @@ sexFactormale:sleep_personMean:ageCenteredSquared          -0.30129    0.10778
 sexFactormale:ageCentered:sleep_personMeanCentered         -0.47191    0.77720
 sexFactormale:ageCenteredSquared:sleep_personMeanCentered   0.25192    0.25677
                                                                  df t value
-(Intercept)                                               261.31526   8.398
-sexFactormale                                             261.53048  -1.159
-sleep_personMean                                          261.37873  -4.546
-ageCentered                                               667.32798   3.089
-ageCenteredSquared                                        447.12110  -1.240
+(Intercept)                                               261.31521   8.398
+sexFactormale                                             261.53042  -1.159
+sleep_personMean                                          261.37867  -4.546
+ageCentered                                               667.32517   3.089
+ageCenteredSquared                                        447.11807  -1.240
 sleep_personMeanCentered                                  616.86197  -3.899
-sexFactormale:sleep_personMean                            261.42255   0.620
-sexFactormale:ageCentered                                 668.34418  -3.085
-sleep_personMean:ageCentered                              667.55202  -3.543
-sexFactormale:ageCenteredSquared                          453.87104   2.789
-sleep_personMean:ageCenteredSquared                       446.91031   2.346
+sexFactormale:sleep_personMean                            261.42250   0.620
+sexFactormale:ageCentered                                 668.34355  -3.085
+sleep_personMean:ageCentered                              667.54922  -3.543
+sexFactormale:ageCenteredSquared                          453.87005   2.789
+sleep_personMean:ageCenteredSquared                       446.90730   2.346
 sexFactormale:sleep_personMeanCentered                    619.99241   0.069
 ageCentered:sleep_personMeanCentered                      625.42997   1.974
 ageCenteredSquared:sleep_personMeanCentered               644.97219  -2.196
-sexFactormale:sleep_personMean:ageCentered                668.20437   2.571
-sexFactormale:sleep_personMean:ageCenteredSquared         453.82812  -2.796
-sexFactormale:ageCentered:sleep_personMeanCentered        641.12293  -0.607
+sexFactormale:sleep_personMean:ageCentered                668.20374   2.571
+sexFactormale:sleep_personMean:ageCenteredSquared         453.82714  -2.796
+sexFactormale:ageCentered:sleep_personMeanCentered        641.12294  -0.607
 sexFactormale:ageCenteredSquared:sleep_personMeanCentered 657.31531   0.981
                                                                      Pr(&gt;|t|)
 (Intercept)                                               0.00000000000000292
 sexFactormale                                                        0.247552
-sleep_personMean                                          0.00000835813054210
+sleep_personMean                                          0.00000835813130436
 ageCentered                                                          0.002090
 ageCenteredSquared                                                   0.215463
 sleep_personMeanCentered                                             0.000107

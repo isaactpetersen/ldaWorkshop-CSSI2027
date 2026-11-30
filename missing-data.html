@@ -356,10 +356,7 @@ window.Quarto = {
 <span class="header-section-number">3.1</span> Describe Missing Data</h2>
 <div class="cell">
 <details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">psych</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/psych/man/describe.html">describe</a></span><span class="op">(</span><span class="va">mydata_long</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details>
-</div>
-<div class="cell">
-<div class="cell-output-display">
+</details><div class="cell-output-display">
 <div data-pagedtable="false">
   <script data-pagedtable-source="" type="application/json">
 {"columns":[{"label":[""],"name":["_rn_"],"type":[""],"align":["left"]},{"label":["vars"],"name":[1],"type":["int"],"align":["right"]},{"label":["n"],"name":[2],"type":["dbl"],"align":["right"]},{"label":["mean"],"name":[3],"type":["dbl"],"align":["right"]},{"label":["sd"],"name":[4],"type":["dbl"],"align":["right"]},{"label":["median"],"name":[5],"type":["dbl"],"align":["right"]},{"label":["trimmed"],"name":[6],"type":["dbl"],"align":["right"]},{"label":["mad"],"name":[7],"type":["dbl"],"align":["right"]},{"label":["min"],"name":[8],"type":["dbl"],"align":["right"]},{"label":["max"],"name":[9],"type":["dbl"],"align":["right"]},{"label":["range"],"name":[10],"type":["dbl"],"align":["right"]},{"label":["skew"],"name":[11],"type":["dbl"],"align":["right"]},{"label":["kurtosis"],"name":[12],"type":["dbl"],"align":["right"]},{"label":["se"],"name":[13],"type":["dbl"],"align":["right"]}],"data":[{"1":"1","2":"1000","3":"125.50000000","4":"72.2043175","5":"125.500000000","6":"125.500000000","7":"92.6625000","8":"1.000000","9":"250.000000","10":"249.000000","11":"0.00000000","12":"-1.2036365","13":"2.28330100","_rn_":"ID"},{"1":"2","2":"1000","3":"2.50000000","4":"1.1185934","5":"2.500000000","6":"2.500000000","7":"1.4826000","8":"1.000000","9":"4.000000","10":"3.000000","11":"0.00000000","12":"-1.3632784","13":"0.03537303","_rn_":"timepoint"},{"1":"3","2":"1000","3":"15.50000000","4":"1.1185934","5":"15.500000000","6":"15.500000000","7":"1.4826000","8":"14.000000","9":"17.000000","10":"3.000000","11":"0.00000000","12":"-1.3632784","13":"0.03537303","_rn_":"age"},{"1":"4","2":"1000","3":"1.44000000","4":"0.4966353","5":"1.000000000","6":"1.425000000","7":"0.0000000","8":"1.000000","9":"2.000000","10":"1.000000","11":"0.24138436","12":"-1.9436743","13":"0.01570499","_rn_":"sex*"},{"1":"5","2":"1000","3":"0.44000000","4":"0.4966353","5":"0.000000000","6":"0.425000000","7":"0.0000000","8":"0.000000","9":"1.000000","10":"1.000000","11":"0.24138436","12":"-1.9436743","13":"0.01570499","_rn_":"sexMale"},{"1":"6","2":"1000","3":"-0.12000000","4":"0.9932707","5":"-1.000000000","6":"-0.150000000","7":"0.0000000","8":"-1.000000","9":"1.000000","10":"2.000000","11":"0.24138436","12":"-1.9436743","13":"0.03140998","_rn_":"sexEffectCode"},{"1":"7","2":"931","3":"0.00502408","4":"1.0044142","5":"-0.008477967","6":"0.002446282","7":"0.9669229","8":"-3.206694","9":"3.233629","10":"6.440323","11":"0.02849379","12":"0.1089007","13":"0.03291835","_rn_":"ses"},{"1":"8","2":"931","3":"8.02526305","4":"1.1315397","5":"8.018337050","6":"8.056317081","7":"1.2021712","8":"5.000000","9":"10.000000","10":"5.000000","11":"-0.21208628","12":"-0.5422655","13":"0.03708471","_rn_":"sleep"},{"1":"9","2":"931","3":"9.87969925","4":"6.6100710","5":"8.000000000","6":"9.112751678","7":"5.9304000","8":"0.000000","9":"30.000000","10":"30.000000","11":"1.00411622","12":"0.6050809","13":"0.21663633","_rn_":"depression"},{"1":"10","2":"931","3":"9.85177229","4":"6.5518236","5":"8.000000000","6":"9.103355705","7":"5.9304000","8":"0.000000","9":"30.000000","10":"30.000000","11":"0.99232855","12":"0.5996769","13":"0.21472734","_rn_":"anxiety"}],"options":{"columns":{"min":{},"max":[10]},"rows":{"min":[10],"max":[10]},"pages":{}}}
@@ -371,7 +368,7 @@ window.Quarto = {
 <details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://amices.org/mice/reference/md.pattern.html">md.pattern</a></span><span class="op">(</span><span class="va">mydata_long</span>, rotate.names <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output-display">
 <div>
-<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-6-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="missing-data_files/figure-html/unnamed-chunk-6-1.png" class="img-fluid figure-img" width="672"></a></p>
+<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-5-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="missing-data_files/figure-html/unnamed-chunk-5-1.png" class="img-fluid figure-img" width="672"></a></p>
 </figure>
 </div>
 </div>
@@ -523,12 +520,9 @@ anxiety             0</code></pre>
 <div class="cell">
 <details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb15"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">future</span><span class="fu">::</span><span class="fu"><a href="https://future.futureverse.org/reference/plan.html">plan</a></span><span class="op">(</span></span>
 <span>  <span class="va">multisession</span>,</span>
-<span>  workers <span class="op">=</span> <span class="va">numCores</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
-</details><div class="cell-output cell-output-error">
-<pre><code>Error:
-! object 'numCores' not found</code></pre>
-</div>
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_parallel_mice</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://amices.org/mice/reference/mice.html">mice</a></span><span class="op">(</span></span>
+<span>  workers <span class="op">=</span> <span class="va">num_cores</span><span class="op">)</span></span>
+<span></span>
+<span><span class="va">mi_parallel_mice</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://amices.org/mice/reference/mice.html">mice</a></span><span class="op">(</span></span>
 <span>  <span class="fu"><a href="https://rdrr.io/r/base/as.data.frame.html">as.data.frame</a></span><span class="op">(</span><span class="va">mydata_long</span><span class="op">)</span>,</span>
 <span>  method <span class="op">=</span> <span class="va">imputationMethods</span>,</span>
 <span>  predictorMatrix <span class="op">=</span> <span class="va">predictorMatrix</span>,</span>
@@ -538,17 +532,17 @@ anxiety             0</code></pre>
 <span>  future <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output cell-output-stdout">
 <pre><code>
- Imputed 5 chains with future (sequential) on 1 worker, 5 iterations (29.86 secs)</code></pre>
+ Imputed 5 chains with future (multisession) on 4 workers, 5 iterations (10.87 secs)</code></pre>
 </div>
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_parallel_mice</span><span class="op">$</span><span class="va">future</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="st">"plan"</span>, <span class="st">"workers"</span><span class="op">)</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb17"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_parallel_mice</span><span class="op">$</span><span class="va">future</span><span class="op">[</span><span class="fu"><a href="https://rdrr.io/r/base/c.html">c</a></span><span class="op">(</span><span class="st">"plan"</span>, <span class="st">"workers"</span><span class="op">)</span><span class="op">]</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output cell-output-stdout">
 <pre><code>$plan
-[1] "sequential"
+[1] "multisession"
 
 $workers
-[1] 1</code></pre>
+[1] 4</code></pre>
 </div>
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb21"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">future</span><span class="fu">::</span><span class="fu"><a href="https://future.futureverse.org/reference/plan.html">plan</a></span><span class="op">(</span><span class="va">multisession</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb19"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">future</span><span class="fu">::</span><span class="fu"><a href="https://future.futureverse.org/reference/plan.html">plan</a></span><span class="op">(</span><span class="va">multisession</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
 </section></section><section id="imputation-diagnostics" class="level2" data-number="3.4"><h2 data-number="3.4" class="anchored" data-anchor-id="imputation-diagnostics">
@@ -556,7 +550,7 @@ $workers
 <section id="logged-events" class="level3" data-number="3.4.1"><h3 data-number="3.4.1" class="anchored" data-anchor-id="logged-events">
 <span class="header-section-number">3.4.1</span> Logged Events</h3>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_mice</span><span class="op">$</span><span class="va">loggedEvents</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb20"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_mice</span><span class="op">$</span><span class="va">loggedEvents</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output cell-output-stdout">
 <pre><code>NULL</code></pre>
 </div>
@@ -566,16 +560,16 @@ $workers
 <p>On convergence, the streams of the trace plots should intermingle and be free of any trend (at the later iterations). Convergence is diagnosed when the variance between different sequences is no larger than the variance within each individual sequence.</p>
 <p><a href="https://stefvanbuuren.name/fimd/sec-algoptions.html" class="uri">https://stefvanbuuren.name/fimd/sec-algoptions.html</a> (archived at <a href="https://perma.cc/4S54-465R" class="uri">https://perma.cc/4S54-465R</a>)</p>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html">plot</a></span><span class="op">(</span><span class="va">mi_mice</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb22"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/graphics/plot.default.html">plot</a></span><span class="op">(</span><span class="va">mi_mice</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output-display">
 <div>
-<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-16-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="missing-data_files/figure-html/unnamed-chunk-16-1.png" class="img-fluid figure-img" width="672"></a></p>
+<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-15-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="missing-data_files/figure-html/unnamed-chunk-15-1.png" class="img-fluid figure-img" width="672"></a></p>
 </figure>
 </div>
 </div>
 <div class="cell-output-display">
 <div>
-<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-16-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="missing-data_files/figure-html/unnamed-chunk-16-2.png" class="img-fluid figure-img" width="672"></a></p>
+<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-15-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-3"><img src="missing-data_files/figure-html/unnamed-chunk-15-2.png" class="img-fluid figure-img" width="672"></a></p>
 </figure>
 </div>
 </div>
@@ -583,10 +577,10 @@ $workers
 </section><section id="density-plots" class="level3" data-number="3.4.3"><h3 data-number="3.4.3" class="anchored" data-anchor-id="density-plots">
 <span class="header-section-number">3.4.3</span> Density Plots</h3>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lattice/man/histogram.html">densityplot</a></span><span class="op">(</span><span class="va">mi_mice</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb23"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lattice/man/histogram.html">densityplot</a></span><span class="op">(</span><span class="va">mi_mice</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output-display">
 <div>
-<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-17-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="missing-data_files/figure-html/unnamed-chunk-17-1.png" class="img-fluid figure-img" width="672"></a></p>
+<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-16-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-4"><img src="missing-data_files/figure-html/unnamed-chunk-16-1.png" class="img-fluid figure-img" width="672"></a></p>
 </figure>
 </div>
 </div>
@@ -594,17 +588,17 @@ $workers
 </section><section id="strip-plots" class="level3" data-number="3.4.4"><h3 data-number="3.4.4" class="anchored" data-anchor-id="strip-plots">
 <span class="header-section-number">3.4.4</span> Strip Plots</h3>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lattice/man/xyplot.html">stripplot</a></span><span class="op">(</span><span class="va">mi_mice</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb24"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lattice/man/xyplot.html">stripplot</a></span><span class="op">(</span><span class="va">mi_mice</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output-display">
 <div>
-<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-18-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="missing-data_files/figure-html/unnamed-chunk-18-1.png" class="img-fluid figure-img" width="672"></a></p>
+<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-17-1.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5"><img src="missing-data_files/figure-html/unnamed-chunk-17-1.png" class="img-fluid figure-img" width="672"></a></p>
 </figure>
 </div>
 </div>
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lattice/man/xyplot.html">stripplot</a></span><span class="op">(</span><span class="va">mi_mice</span>, <span class="va">depression</span> <span class="op">~</span> <span class="va">.imp</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb25"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lattice/man/xyplot.html">stripplot</a></span><span class="op">(</span><span class="va">mi_mice</span>, <span class="va">depression</span> <span class="op">~</span> <span class="va">.imp</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output-display">
 <div>
-<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-18-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="missing-data_files/figure-html/unnamed-chunk-18-2.png" class="img-fluid figure-img" width="672"></a></p>
+<figure class="figure"><p><a href="missing-data_files/figure-html/unnamed-chunk-17-2.png" class="lightbox" data-gallery="quarto-lightbox-gallery-6"><img src="missing-data_files/figure-html/unnamed-chunk-17-2.png" class="img-fluid figure-img" width="672"></a></p>
 </figure>
 </div>
 </div>
@@ -614,7 +608,7 @@ $workers
 <section id="modifycreate-new-variables" class="level3" data-number="3.5.1"><h3 data-number="3.5.1" class="anchored" data-anchor-id="modifycreate-new-variables">
 <span class="header-section-number">3.5.1</span> Modify/Create New Variables</h3>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_mice_long</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://tidyr.tidyverse.org/reference/complete.html">complete</a></span><span class="op">(</span> <span class="co"># return the completed (imputed) data</span></span>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb26"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_mice_long</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://tidyr.tidyverse.org/reference/complete.html">complete</a></span><span class="op">(</span> <span class="co"># return the completed (imputed) data</span></span>
 <span>  <span class="va">mi_mice</span>,</span>
 <span>  action <span class="op">=</span> <span class="st">"long"</span>,</span>
 <span>  include <span class="op">=</span> <span class="cn">TRUE</span><span class="op">)</span></span>
@@ -647,7 +641,7 @@ $workers
 </section><section id="convert-to-mids-object" class="level3" data-number="3.5.2"><h3 data-number="3.5.2" class="anchored" data-anchor-id="convert-to-mids-object">
 <span class="header-section-number">3.5.2</span> Convert to <code>mids</code> object</h3>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb29"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_mice_long_mids</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://amices.org/mice/reference/as.mids.html">as.mids</a></span><span class="op">(</span><span class="va">mi_mice_long</span><span class="op">)</span></span>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb27"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">mi_mice_long_mids</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://amices.org/mice/reference/as.mids.html">as.mids</a></span><span class="op">(</span><span class="va">mi_mice_long</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">mi_mice_wide_mids</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://amices.org/mice/reference/as.mids.html">as.mids</a></span><span class="op">(</span><span class="va">mi_mice_wide</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
@@ -659,7 +653,7 @@ $workers
 <section id="fit-model" class="level4" data-number="3.6.1.1"><h4 data-number="3.6.1.1" class="anchored" data-anchor-id="fit-model">
 <span class="header-section-number">3.6.1.1</span> Fit Model</h4>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb30"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_mice</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/with.html">with</a></span><span class="op">(</span></span>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb28"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_mice</span> <span class="op">&lt;-</span> <span class="fu"><a href="https://rdrr.io/r/base/with.html">with</a></span><span class="op">(</span></span>
 <span>  data <span class="op">=</span> <span class="va">mi_mice_long_mids</span>,</span>
 <span>  expr <span class="op">=</span> <span class="fu">lmerTest</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lmerTest/man/lmer.html">lmer</a></span><span class="op">(</span></span>
 <span>    formula <span class="op">=</span> <span class="va">depression</span> <span class="op">~</span> <span class="va">sexFactor</span> <span class="op">+</span> <span class="va">ageCentered</span> <span class="op">+</span> <span class="va">sexFactor</span><span class="op">:</span><span class="va">ageCentered</span> <span class="op">+</span> </span>
@@ -672,7 +666,7 @@ $workers
 </section><section id="model-summary" class="level4" data-number="3.6.1.2"><h4 data-number="3.6.1.2" class="anchored" data-anchor-id="model-summary">
 <span class="header-section-number">3.6.1.2</span> Model Summary</h4>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb31"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_mice</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb29"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_mice</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output cell-output-stdout">
 <pre><code>call :
 with.mids(data = mi_mice_long_mids, expr = lmerTest::lmer(formula = depression ~ 
@@ -693,110 +687,110 @@ Linear mixed model fit by REML ['lmerModLmerTest']
 Formula: depression ~ sexFactor + ageCentered + sexFactor:ageCentered +  
     sleep + sleep:ageCentered + sexFactor:sleep + sexFactor:sleep:ageCentered +  
     (1 + ageCentered | ID)
-REML criterion at convergence: 5102.748
+REML criterion at convergence: 5102.324
 Random effects:
  Groups   Name        Std.Dev. Corr 
- ID       (Intercept) 3.789         
+ ID       (Intercept) 3.790         
           ageCentered 1.499    0.57 
- Residual             1.774         
+ Residual             1.773         
 Number of obs: 1000, groups:  ID, 250
 Fixed Effects:
                       (Intercept)                    sexFactorfemale  
-                         15.35933                            1.98820  
+                         15.35905                            1.96060  
                       ageCentered                              sleep  
-                         -0.84863                           -0.88422  
+                         -0.84890                           -0.88419  
       sexFactorfemale:ageCentered                  ageCentered:sleep  
-                          2.60367                            0.01942  
+                          2.62705                            0.01946  
             sexFactorfemale:sleep  sexFactorfemale:ageCentered:sleep  
-                          0.04039                           -0.12621  
+                          0.04388                           -0.12906  
 
 [[2]]
 Linear mixed model fit by REML ['lmerModLmerTest']
 Formula: depression ~ sexFactor + ageCentered + sexFactor:ageCentered +  
     sleep + sleep:ageCentered + sexFactor:sleep + sexFactor:sleep:ageCentered +  
     (1 + ageCentered | ID)
-REML criterion at convergence: 5099.018
+REML criterion at convergence: 5101.272
 Random effects:
  Groups   Name        Std.Dev. Corr 
- ID       (Intercept) 3.801         
-          ageCentered 1.518    0.55 
- Residual             1.756         
+ ID       (Intercept) 3.802         
+          ageCentered 1.517    0.55 
+ Residual             1.759         
 Number of obs: 1000, groups:  ID, 250
 Fixed Effects:
                       (Intercept)                    sexFactorfemale  
-                         16.19658                            1.07289  
+                        16.248427                           1.021894  
                       ageCentered                              sleep  
-                         -0.63998                           -0.99307  
+                        -0.689686                          -0.999167  
       sexFactorfemale:ageCentered                  ageCentered:sleep  
-                          2.50714                            0.00242  
+                         2.558428                           0.007967  
             sexFactorfemale:sleep  sexFactorfemale:ageCentered:sleep  
-                          0.15416                           -0.12000  
+                         0.160150                          -0.125745  
 
 [[3]]
 Linear mixed model fit by REML ['lmerModLmerTest']
 Formula: depression ~ sexFactor + ageCentered + sexFactor:ageCentered +  
     sleep + sleep:ageCentered + sexFactor:sleep + sexFactor:sleep:ageCentered +  
     (1 + ageCentered | ID)
-REML criterion at convergence: 5135.067
+REML criterion at convergence: 5133.68
 Random effects:
  Groups   Name        Std.Dev. Corr 
- ID       (Intercept) 3.761         
-          ageCentered 1.497    0.58 
- Residual             1.827         
+ ID       (Intercept) 3.763         
+          ageCentered 1.499    0.58 
+ Residual             1.824         
 Number of obs: 1000, groups:  ID, 250
 Fixed Effects:
                       (Intercept)                    sexFactorfemale  
-                        16.005936                           2.236513  
+                        16.009753                           2.194087  
                       ageCentered                              sleep  
-                        -0.644327                          -0.972059  
+                        -0.644698                          -0.972837  
       sexFactorfemale:ageCentered                  ageCentered:sleep  
-                         1.985518                           0.008007  
+                         1.987900                           0.007766  
             sexFactorfemale:sleep  sexFactorfemale:ageCentered:sleep  
-                         0.017228                          -0.065530  
+                         0.022924                          -0.065564  
 
 [[4]]
 Linear mixed model fit by REML ['lmerModLmerTest']
 Formula: depression ~ sexFactor + ageCentered + sexFactor:ageCentered +  
     sleep + sleep:ageCentered + sexFactor:sleep + sexFactor:sleep:ageCentered +  
     (1 + ageCentered | ID)
-REML criterion at convergence: 5082.771
+REML criterion at convergence: 5083.34
 Random effects:
  Groups   Name        Std.Dev. Corr 
  ID       (Intercept) 3.799         
-          ageCentered 1.535    0.57 
- Residual             1.731         
+          ageCentered 1.533    0.57 
+ Residual             1.733         
 Number of obs: 1000, groups:  ID, 250
 Fixed Effects:
                       (Intercept)                    sexFactorfemale  
-                         15.84159                            1.71636  
+                         15.83963                            1.75343  
                       ageCentered                              sleep  
-                         -1.06624                           -0.95303  
+                         -1.06448                           -0.95278  
       sexFactorfemale:ageCentered                  ageCentered:sleep  
-                          2.68593                            0.06101  
+                          2.67093                            0.06078  
             sexFactorfemale:sleep  sexFactorfemale:ageCentered:sleep  
-                          0.08381                           -0.15154  
+                          0.07892                           -0.14925  
 
 [[5]]
 Linear mixed model fit by REML ['lmerModLmerTest']
 Formula: depression ~ sexFactor + ageCentered + sexFactor:ageCentered +  
     sleep + sleep:ageCentered + sexFactor:sleep + sexFactor:sleep:ageCentered +  
     (1 + ageCentered | ID)
-REML criterion at convergence: 5114.765
+REML criterion at convergence: 5112.834
 Random effects:
  Groups   Name        Std.Dev. Corr 
- ID       (Intercept) 3.737         
-          ageCentered 1.491    0.63 
- Residual             1.813         
+ ID       (Intercept) 3.741         
+          ageCentered 1.492    0.62 
+ Residual             1.809         
 Number of obs: 1000, groups:  ID, 250
 Fixed Effects:
                       (Intercept)                    sexFactorfemale  
-                         15.74746                            2.14466  
+                         15.74549                            2.10321  
                       ageCentered                              sleep  
-                         -0.47781                           -0.93500  
+                         -0.47898                           -0.93475  
       sexFactorfemale:ageCentered                  ageCentered:sleep  
-                          2.22335                           -0.01803  
+                          2.12913                           -0.01789  
             sexFactorfemale:sleep  sexFactorfemale:ageCentered:sleep  
-                          0.02546                           -0.08941  </code></pre>
+                          0.03117                           -0.07719  </code></pre>
 </div>
 </div>
 <div id="tbl-pooledObjects" class="quarto-float quarto-figure quarto-figure-center anchored">
@@ -862,35 +856,35 @@ Table&nbsp;1: Elements of pooled object
 </figure>
 </div>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb33"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_mice_pooled</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://amices.org/mice/reference/pool.html">pool</a></span><span class="op">(</span><span class="va">linearGCM_mice</span><span class="op">)</span></span>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb31"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_mice_pooled</span> <span class="op">&lt;-</span> <span class="fu">mice</span><span class="fu">::</span><span class="fu"><a href="https://amices.org/mice/reference/pool.html">pool</a></span><span class="op">(</span><span class="va">linearGCM_mice</span><span class="op">)</span></span>
 <span></span>
 <span><span class="va">linearGCM_mice_pooled</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output cell-output-stdout">
 <pre><code>Class: mipo    m = 5 
                                term m    estimate        ubar            b
-1                       (Intercept) 5 15.83017892 2.256778174 0.0984529972
-2                   sexFactorfemale 5  1.83172298 4.133072817 0.2188522836
-3                       ageCentered 5 -0.73539774 0.626591431 0.0515078767
-4                             sleep 5 -0.94747608 0.033703847 0.0017176927
-5       sexFactorfemale:ageCentered 5  2.40112035 1.119580449 0.0844273880
-6                 ageCentered:sleep 5  0.01456458 0.009444038 0.0008583766
-7             sexFactorfemale:sleep 5  0.06420938 0.060787571 0.0031877557
-8 sexFactorfemale:ageCentered:sleep 5 -0.11053774 0.016734799 0.0011221435
+1                       (Intercept) 5 15.84046905 2.257258050 0.1089689643
+2                   sexFactorfemale 5  1.80664300 4.133594471 0.2201072842
+3                       ageCentered 5 -0.74534955 0.626626170 0.0491879357
+4                             sleep 5 -0.94874443 0.033710626 0.0018756972
+5       sexFactorfemale:ageCentered 5  2.39468731 1.120480226 0.0982780551
+6                 ageCentered:sleep 5  0.01561705 0.009444875 0.0008244436
+7             sexFactorfemale:sleep 5  0.06740859 0.060796135 0.0031446852
+8 sexFactorfemale:ageCentered:sleep 5 -0.10936178 0.016746068 0.0013001808
            t dfcom       df        riv     lambda        fmi
-1 2.37492177   988 593.1339 0.05235056 0.04974631 0.05293437
-2 4.39569556   988 507.3527 0.06354176 0.05974543 0.06343016
-3 0.68840088   988 319.5232 0.09864395 0.08978700 0.09543133
-4 0.03576508   988 524.4955 0.06115715 0.05763251 0.06120550
-5 1.22089331   988 353.6699 0.09049181 0.08298257 0.08812468
-6 0.01047409   988 282.2755 0.10906901 0.09834285 0.10466416
-7 0.06461288   988 511.6980 0.06292909 0.05920347 0.06285920
-8 0.01808137   988 402.8435 0.08046539 0.07447290 0.07903391</code></pre>
+1 2.38802081   988 548.6822 0.05792991 0.05475780 0.05818456
+2 4.39772321   988 504.8443 0.06389808 0.06006034 0.06376202
+3 0.68565169   988 337.5576 0.09419575 0.08608675 0.09145390
+4 0.03596146   988 485.1321 0.06676935 0.06259024 0.06643104
+5 1.23841389   988 295.1499 0.10525279 0.09522961 0.10129884
+6 0.01043421   988 296.9159 0.10474806 0.09481624 0.10085249
+7 0.06456976   988 517.8592 0.06207010 0.05844256 0.06205797
+8 0.01830629   988 341.9203 0.09316915 0.08522849 0.09053274</code></pre>
 </div>
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb35"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html">summary</a></span><span class="op">(</span><span class="va">linearGCM_mice_pooled</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb33"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html">summary</a></span><span class="op">(</span><span class="va">linearGCM_mice_pooled</span><span class="op">)</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details><div class="cell-output-display">
 <div data-pagedtable="false">
   <script data-pagedtable-source="" type="application/json">
-{"columns":[{"label":["term"],"name":[1],"type":["fct"],"align":["left"]},{"label":["estimate"],"name":[2],"type":["dbl"],"align":["right"]},{"label":["std.error"],"name":[3],"type":["dbl"],"align":["right"]},{"label":["statistic"],"name":[4],"type":["dbl"],"align":["right"]},{"label":["df"],"name":[5],"type":["dbl"],"align":["right"]},{"label":["p.value"],"name":[6],"type":["dbl"],"align":["right"]}],"data":[{"1":"(Intercept)","2":"15.83017892","3":"1.5410781","4":"10.2721457","5":"593.1339","6":"0.00000000000000000000006815799"},{"1":"sexFactorfemale","2":"1.83172298","3":"2.0965914","4":"0.8736671","5":"507.3527","6":"0.38271289578494205319003640398"},{"1":"ageCentered","2":"-0.73539774","3":"0.8296993","4":"-0.8863425","5":"319.5232","6":"0.37609957722825482218098613885"},{"1":"sleep","2":"-0.94747608","3":"0.1891166","4":"-5.0100109","5":"524.4955","6":"0.00000074509101587215328373553"},{"1":"sexFactorfemale:ageCentered","2":"2.40112035","3":"1.1049404","4":"2.1730768","5":"353.6699","6":"0.03043779084262753995004935348"},{"1":"ageCentered:sleep","2":"0.01456458","3":"0.1023430","4":"0.1423115","5":"282.2755","6":"0.88693551787659141716346766771"},{"1":"sexFactorfemale:sleep","2":"0.06420938","3":"0.2541906","4":"0.2526032","5":"511.6980","6":"0.80067626106820943832076409308"},{"1":"sexFactorfemale:ageCentered:sleep","2":"-0.11053774","3":"0.1344670","4":"-0.8220437","5":"402.8435","6":"0.41153828339757925203201693876"}],"options":{"columns":{"min":{},"max":[10]},"rows":{"min":[10],"max":[10]},"pages":{}}}
+{"columns":[{"label":["term"],"name":[1],"type":["fct"],"align":["left"]},{"label":["estimate"],"name":[2],"type":["dbl"],"align":["right"]},{"label":["std.error"],"name":[3],"type":["dbl"],"align":["right"]},{"label":["statistic"],"name":[4],"type":["dbl"],"align":["right"]},{"label":["df"],"name":[5],"type":["dbl"],"align":["right"]},{"label":["p.value"],"name":[6],"type":["dbl"],"align":["right"]}],"data":[{"1":"(Intercept)","2":"15.84046905","3":"1.5453222","4":"10.2505929","5":"548.6822","6":"0.0000000000000000000001119243"},{"1":"sexFactorfemale","2":"1.80664300","3":"2.0970749","4":"0.8615062","5":"504.8443","6":"0.3893683168988211207306449069"},{"1":"ageCentered","2":"-0.74534955","3":"0.8280409","4":"-0.9001362","5":"337.5576","6":"0.3686894953481523184990464870"},{"1":"sleep","2":"-0.94874443","3":"0.1896351","4":"-5.0030007","5":"485.1321","6":"0.0000007905826403194060894182"},{"1":"sexFactorfemale:ageCentered","2":"2.39468731","3":"1.1128405","4":"2.1518694","5":"295.1499","6":"0.0322186110497418576326111861"},{"1":"ageCentered:sleep","2":"0.01561705","3":"0.1021480","4":"0.1528865","5":"296.9159","6":"0.8785915912431399021897959756"},{"1":"sexFactorfemale:sleep","2":"0.06740859","3":"0.2541058","4":"0.2652777","5":"517.8592","6":"0.7909011426902636809899149739"},{"1":"sexFactorfemale:ageCentered:sleep","2":"-0.10936178","3":"0.1353007","4":"-0.8082867","5":"341.9203","6":"0.4194875427955198077256682154"}],"options":{"columns":{"min":{},"max":[10]},"rows":{"min":[10],"max":[10]},"pages":{}}}
   </script>
 </div>
 </div>
@@ -900,7 +894,7 @@ Table&nbsp;1: Elements of pooled object
 <section id="model-syntax" class="level4" data-number="3.6.2.1"><h4 data-number="3.6.2.1" class="anchored" data-anchor-id="model-syntax">
 <span class="header-section-number">3.6.2.1</span> Model Syntax</h4>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb36"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_syntax</span> <span class="op">&lt;-</span> <span class="st">'</span></span>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb34"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_syntax</span> <span class="op">&lt;-</span> <span class="st">'</span></span>
 <span><span class="st">  # Intercept and slope</span></span>
 <span><span class="st">  intercept =~ 1*depression_1 + 1*depression_2 + 1*depression_3 + 1*depression_4</span></span>
 <span><span class="st">  slope =~ 0*depression_1 + 1*depression_2 + 2*depression_3 + 3*depression_4</span></span>
@@ -930,7 +924,7 @@ Table&nbsp;1: Elements of pooled object
 </section><section id="fit-model-1" class="level4" data-number="3.6.2.2"><h4 data-number="3.6.2.2" class="anchored" data-anchor-id="fit-model-1">
 <span class="header-section-number">3.6.2.2</span> Fit Model</h4>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb37"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_fit_mice</span> <span class="op">&lt;-</span> <span class="fu">lavaan.mi</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lavaan.mi/man/lavaan.mi.html">sem.mi</a></span><span class="op">(</span></span>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb35"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="va">linearGCM_fit_mice</span> <span class="op">&lt;-</span> <span class="fu">lavaan.mi</span><span class="fu">::</span><span class="fu"><a href="https://rdrr.io/pkg/lavaan.mi/man/lavaan.mi.html">sem.mi</a></span><span class="op">(</span></span>
 <span>  <span class="va">linearGCM_syntax</span>,</span>
 <span>  data <span class="op">=</span> <span class="va">mi_mice_wide_mids</span>,</span>
 <span>  missing <span class="op">=</span> <span class="st">"ML"</span>, <span class="co"># FIML</span></span>
@@ -942,7 +936,7 @@ Table&nbsp;1: Elements of pooled object
 </section><section id="model-summary-1" class="level4" data-number="3.6.2.3"><h4 data-number="3.6.2.3" class="anchored" data-anchor-id="model-summary-1">
 <span class="header-section-number">3.6.2.3</span> Model Summary</h4>
 <div class="cell">
-<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb38"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html">summary</a></span><span class="op">(</span></span>
+<details open="" class="code-fold"><summary>Code</summary><div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb36"><pre class="downlit sourceCode r code-with-copy"><code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/summary.html">summary</a></span><span class="op">(</span></span>
 <span>  <span class="va">linearGCM_fit_mice</span>,</span>
 <span>  fit_measures <span class="op">=</span> <span class="cn">TRUE</span>,</span>
 <span>  standardized <span class="op">=</span> <span class="cn">TRUE</span>,</span>
@@ -971,90 +965,90 @@ Test statistic(s) pooled using the D4 pooling method.
 Model Test User Model:
 
                                                     Standard      Scaled
-  Test statistic                                      46.920      43.683
+  Test statistic                                      47.434      44.091
   Degrees of freedom                                      19          19
   P-value                                              0.000       0.001
-  Average scaling correction factor                                1.074
+  Average scaling correction factor                                1.076
   Pooling method                                          D4            
     Pooled statistic                              "standard"            
     "yuan.bentler.mplus" correction applied            AFTER     pooling
 
 Model Test Baseline Model:
 
-  Test statistic                              1219.809    1049.685
+  Test statistic                              1227.530    1054.488
   Degrees of freedom                                26          26
   P-value                                        0.000       0.000
-  Scaling correction factor                                  1.162
+  Scaling correction factor                                  1.164
 
 User Model versus Baseline Model:
 
-  Comparative Fit Index (CFI)                    0.977       0.976
+  Comparative Fit Index (CFI)                    0.976       0.976
   Tucker-Lewis Index (TLI)                       0.968       0.967
                                                                   
-  Robust Comparative Fit Index (CFI)                         0.977
+  Robust Comparative Fit Index (CFI)                         0.976
   Robust Tucker-Lewis Index (TLI)                            0.968
   Bentler-Bonett Non-normed Fit Index (NNFI)     0.968       0.968
-  Bentler-Bonett Normed Fit Index (NFI)          0.962       0.958
+  Bentler-Bonett Normed Fit Index (NFI)          0.961       0.958
   Parsimony Normed Fit Index (PNFI)              0.703       0.700
   Bollen's Relative Fit Index (RFI)              0.947       0.943
-  Bollen's Incremental Fit Index (IFI)           0.977       0.976
-  Relative Noncentrality Index (RNI)             0.977       0.977
+  Bollen's Incremental Fit Index (IFI)           0.976       0.976
+  Relative Noncentrality Index (RNI)             0.976       0.976
 
 Loglikelihood and Information Criteria:
 
-  Loglikelihood user model (H0)              -2477.064   -2477.064
+  Loglikelihood user model (H0)              -2476.903   -2476.903
   Scaling correction factor                                  1.228
       for the MLR correction                                      
-  Loglikelihood unrestricted model (H1)      -2449.191   -2449.191
-  Scaling correction factor                                  1.144
+  Loglikelihood unrestricted model (H1)      -2448.878   -2448.878
+  Scaling correction factor                                  1.145
       for the MLR correction                                      
                                                                   
-  Akaike (AIC)                                4984.127    4984.127
-  Bayesian (BIC)                              5036.949    5036.949
-  Sample-size adjusted Bayesian (SABIC)       4989.398    4989.398
+  Akaike (AIC)                                4983.806    4983.806
+  Bayesian (BIC)                              5036.628    5036.628
+  Sample-size adjusted Bayesian (SABIC)       4989.077    4989.077
 
 Root Mean Square Error of Approximation:
 
   RMSEA                                          0.077       0.072
-  90 Percent confidence interval - lower         0.049       0.045
-  90 Percent confidence interval - upper         0.105       0.099
-  P-value H_0: RMSEA &lt;= 0.050                    0.054       0.087
-  P-value H_0: RMSEA &gt;= 0.080                    0.450       0.334
+  90 Percent confidence interval - lower         0.050       0.045
+  90 Percent confidence interval - upper         0.105       0.100
+  P-value H_0: RMSEA &lt;= 0.050                    0.050       0.081
+  P-value H_0: RMSEA &gt;= 0.080                    0.467       0.348
                                                                   
   Robust RMSEA                                               0.088
-  90 Percent confidence interval - lower                     0.060
+  90 Percent confidence interval - lower                     0.061
   90 Percent confidence interval - upper                     0.117
-  P-value H_0: Robust RMSEA &lt;= 0.050                         0.015
-  P-value H_0: Robust RMSEA &gt;= 0.080                         0.702
+  P-value H_0: Robust RMSEA &lt;= 0.050                         0.014
+  P-value H_0: Robust RMSEA &gt;= 0.080                         0.712
 
 Standardized Root Mean Square Residual:
 
-  RMR                                            1.019       1.019
-  RMR (No Mean)                                  1.116       1.116
+  RMR                                            1.018       1.018
+  RMR (No Mean)                                  1.115       1.115
   SRMR                                           0.082       0.082
 
 Goodness of Fit Index:
 
-  Goodness of Fit Index (GFI)                    0.976            
-  90 Percent confidence interval - lower         0.956            
+  Goodness of Fit Index (GFI)                    0.975            
+  90 Percent confidence interval - lower         0.955            
   90 Percent confidence interval - upper         0.990            
                                                                   
   Robust GFI                                                 0.968
-  90 Percent confidence interval - lower                     0.946
+  90 Percent confidence interval - lower                     0.945
   90 Percent confidence interval - upper                     0.985
 
 Other Fit Indices:
 
-  Hoelter Critical N (CN) alpha = 0.05          161.610     161.610
-  Hoelter Critical N (CN) alpha = 0.01          193.832     193.832
+  Hoelter Critical N (CN) alpha = 0.05          159.872     159.872
+  Hoelter Critical N (CN) alpha = 0.01          191.745     191.745
                                                                    
   Goodness of Fit Index LISREL (GFI)              0.973       0.973
   Adjusted Goodness of Fit Index LISREL (AGFI)    0.923       0.923
   Parsimony Goodness of Fit Index (PGFI)          0.342       0.342
                                                                    
-  McDonald Fit Index (MFI)                        0.946       0.946
+  McDonald Fit Index (MFI)                        0.945       0.945
                                                                    
-  Expected Cross-Validation Index (ECVI)          0.308       0.308
+  Expected Cross-Validation Index (ECVI)          0.310       0.310
 
 Parameter Estimates:
 
@@ -1082,9 +1076,9 @@ Latent Variables:
     depression_4      1.000                                        4.038
   slope =~                                                              
     depression_1      0.000                                        0.000
-    depression_2      1.000                                        1.701
-    depression_3      2.000                                        3.402
-    depression_4      3.000                                        5.104
+    depression_2      1.000                                        1.702
+    depression_3      2.000                                        3.405
+    depression_4      3.000                                        5.107
   Std.all
          
     0.935
@@ -1100,38 +1094,38 @@ Latent Variables:
 Regressions:
                    Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
   intercept ~                                                           
-    sexMale          -2.314    0.551   -4.203      Inf    0.000   -0.573
+    sexMale          -2.314    0.549   -4.216      Inf    0.000   -0.573
   slope ~                                                               
-    sexMale          -1.539    0.222   -6.925      Inf    0.000   -0.905
+    sexMale          -1.543    0.222   -6.967      Inf    0.000   -0.907
   depression_1 ~                                                        
-    sleep_1          -0.791    0.131   -6.055      Inf    0.000   -0.791
+    sleep_1          -0.790    0.130   -6.063      Inf    0.000   -0.790
   depression_2 ~                                                        
-    sleep_2          -0.974    0.103   -9.423  804.857    0.000   -0.974
+    sleep_2          -0.972    0.103   -9.430      Inf    0.000   -0.972
   depression_3 ~                                                        
-    sleep_3          -0.990    0.124   -7.982  274.360    0.000   -0.990
+    sleep_3          -0.986    0.124   -7.979  423.061    0.000   -0.986
   depression_4 ~                                                        
-    sleep_4          -0.900    0.179   -5.042  242.711    0.000   -0.900
+    sleep_4          -0.895    0.178   -5.032  332.946    0.000   -0.895
   Std.all
          
    -0.284
          
-   -0.449
+   -0.450
          
-   -0.211
+   -0.210
          
-   -0.193
+   -0.192
          
    -0.157
          
-   -0.125
+   -0.124
 
 Covariances:
                    Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
  .intercept ~~                                                          
-   .slope             3.104    0.521    5.954  782.471    0.000    0.527
+   .slope             3.105    0.519    5.978  680.287    0.000    0.528
   Std.all
          
-    0.527
+    0.528
 
 Intercepts:
                    Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
@@ -1139,40 +1133,40 @@ Intercepts:
    .depression_2      0.000                                        0.000
    .depression_3      0.000                                        0.000
    .depression_4      0.000                                        0.000
-   .intercept        17.487    1.127   15.520      Inf    0.000    4.331
-   .slope             1.177    0.633    1.859  452.471    0.064    0.692
+   .intercept        17.480    1.124   15.553      Inf    0.000    4.329
+   .slope             1.166    0.632    1.846  518.524    0.065    0.685
   Std.all
     0.000
     0.000
     0.000
     0.000
-    4.331
-    0.692
+    4.329
+    0.685
 
 Variances:
                    Estimate  Std.Err  t-value       df  P(&gt;|t|)   Std.lv
-   .depression_1      1.717    0.457    3.757   69.505    0.000    1.717
-   .depression_2      1.817    0.342    5.316  125.818    0.000    1.817
-   .depression_3      2.115    0.454    4.659   38.212    0.000    2.115
-   .depression_4      5.681    1.058    5.369   90.930    0.000    5.681
-   .intercept        14.984    2.035    7.365      Inf    0.000    0.919
-   .slope             2.310    0.329    7.020  620.663    0.000    0.798
+   .depression_1      1.719    0.455    3.775   67.744    0.000    1.719
+   .depression_2      1.812    0.341    5.317  117.998    0.000    1.812
+   .depression_3      2.103    0.453    4.646   46.349    0.000    2.103
+   .depression_4      5.708    1.055    5.410   93.735    0.000    5.708
+   .intercept        14.989    2.028    7.392      Inf    0.000    0.919
+   .slope             2.311    0.328    7.044  715.208    0.000    0.797
   Std.all
     0.092
-    0.061
-    0.045
+    0.060
+    0.044
     0.078
     0.919
-    0.798
+    0.797
 
 R-Square:
                    Estimate
     depression_1      0.908
-    depression_2      0.939
-    depression_3      0.955
+    depression_2      0.940
+    depression_3      0.956
     depression_4      0.922
     intercept         0.081
-    slope             0.202</code></pre>
+    slope             0.203</code></pre>
 </div>
 </div>
 
@@ -1741,349 +1735,341 @@ R-Square:
   </script><script type="application/javascript">
   window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
   </script><div class="modal fade" id="quarto-embedded-source-code-modal" tabindex="-1" aria-labelledby="quarto-embedded-source-code-modal-label" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable"><div class="modal-content"><div class="modal-header"><h5 class="modal-title" id="quarto-embedded-source-code-modal-label">Source Code</h5><button class="btn-close" data-bs-dismiss="modal"></button></div><div class="modal-body"><div class="">
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb40" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb40-1"><a href="#cb40-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb40-2"><a href="#cb40-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Missing Data"</span></span>
-<span id="cb40-3"><a href="#cb40-3" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
-<span id="cb40-4"><a href="#cb40-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-5"><a href="#cb40-5" aria-hidden="true" tabindex="-1"></a><span class="fu"># Preamble</span></span>
-<span id="cb40-6"><a href="#cb40-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-9"><a href="#cb40-9" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-10"><a href="#cb40-10" aria-hidden="true" tabindex="-1"></a><span class="co">#| include: false</span></span>
-<span id="cb40-11"><a href="#cb40-11" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-12"><a href="#cb40-12" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">scipen =</span> <span class="dv">999</span>) <span class="co"># suppress scientific notation</span></span>
-<span id="cb40-13"><a href="#cb40-13" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-14"><a href="#cb40-14" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-15"><a href="#cb40-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## Load Libraries</span></span>
-<span id="cb40-16"><a href="#cb40-16" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-19"><a href="#cb40-19" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-20"><a href="#cb40-20" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"mice"</span>)</span>
-<span id="cb40-21"><a href="#cb40-21" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"miceadds"</span>)</span>
-<span id="cb40-22"><a href="#cb40-22" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"micemd"</span>)</span>
-<span id="cb40-23"><a href="#cb40-23" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"lme4"</span>)</span>
-<span id="cb40-24"><a href="#cb40-24" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"lmerTest"</span>)</span>
-<span id="cb40-25"><a href="#cb40-25" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"broom.mixed"</span>)</span>
-<span id="cb40-26"><a href="#cb40-26" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"lavaan"</span>)</span>
-<span id="cb40-27"><a href="#cb40-27" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"lavaan.mi"</span>)</span>
-<span id="cb40-28"><a href="#cb40-28" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"psych"</span>)</span>
-<span id="cb40-29"><a href="#cb40-29" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"parallelly"</span>)</span>
-<span id="cb40-30"><a href="#cb40-30" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"future"</span>)</span>
-<span id="cb40-31"><a href="#cb40-31" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"future.apply"</span>)</span>
-<span id="cb40-32"><a href="#cb40-32" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"tidyverse"</span>)</span>
-<span id="cb40-33"><a href="#cb40-33" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-34"><a href="#cb40-34" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-35"><a href="#cb40-35" aria-hidden="true" tabindex="-1"></a><span class="fu">## Load Data</span></span>
-<span id="cb40-36"><a href="#cb40-36" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-37"><a href="#cb40-37" aria-hidden="true" tabindex="-1"></a>The data for this example were <span class="co">[</span><span class="ot">simulated</span><span class="co">](simulate-data.qmd)</span>:</span>
-<span id="cb40-38"><a href="#cb40-38" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-41"><a href="#cb40-41" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-42"><a href="#cb40-42" aria-hidden="true" tabindex="-1"></a>mydata_long <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"./data/mydata_long.csv"</span>)</span>
-<span id="cb40-43"><a href="#cb40-43" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-44"><a href="#cb40-44" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-45"><a href="#cb40-45" aria-hidden="true" tabindex="-1"></a><span class="fu"># Full Information Maximum Likelihood {#sec-fiml}</span></span>
-<span id="cb40-46"><a href="#cb40-46" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-47"><a href="#cb40-47" aria-hidden="true" tabindex="-1"></a>For examples using full information maximum likelihood (FIML), see examples of structural equation models <span class="co">[</span><span class="ot">here</span><span class="co">](structural-equation-models.qmd)</span>.</span>
-<span id="cb40-48"><a href="#cb40-48" aria-hidden="true" tabindex="-1"></a>You can include cases with missingness on predictors by specifying <span class="in">`fixed_x = FALSE`</span>.</span>
-<span id="cb40-49"><a href="#cb40-49" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-50"><a href="#cb40-50" aria-hidden="true" tabindex="-1"></a><span class="fu"># Multiple Imputation {#sec-multipleImputation}</span></span>
-<span id="cb40-51"><a href="#cb40-51" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-52"><a href="#cb40-52" aria-hidden="true" tabindex="-1"></a><span class="fu">## Describe Missing Data</span></span>
-<span id="cb40-53"><a href="#cb40-53" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-56"><a href="#cb40-56" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-57"><a href="#cb40-57" aria-hidden="true" tabindex="-1"></a><span class="co">#| eval: false</span></span>
-<span id="cb40-58"><a href="#cb40-58" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-59"><a href="#cb40-59" aria-hidden="true" tabindex="-1"></a>psych<span class="sc">::</span><span class="fu">describe</span>(mydata_long)</span>
-<span id="cb40-60"><a href="#cb40-60" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-61"><a href="#cb40-61" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-64"><a href="#cb40-64" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-65"><a href="#cb40-65" aria-hidden="true" tabindex="-1"></a><span class="co">#| echo: false</span></span>
-<span id="cb40-66"><a href="#cb40-66" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-67"><a href="#cb40-67" aria-hidden="true" tabindex="-1"></a>rmarkdown<span class="sc">::</span><span class="fu">paged_table</span>(psych<span class="sc">::</span><span class="fu">describe</span>(mydata_long))</span>
-<span id="cb40-68"><a href="#cb40-68" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-69"><a href="#cb40-69" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-72"><a href="#cb40-72" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-73"><a href="#cb40-73" aria-hidden="true" tabindex="-1"></a>mice<span class="sc">::</span><span class="fu">md.pattern</span>(mydata_long, <span class="at">rotate.names =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb40-74"><a href="#cb40-74" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-75"><a href="#cb40-75" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-76"><a href="#cb40-76" aria-hidden="true" tabindex="-1"></a><span class="fu">## Pre-Imputation Setup</span></span>
-<span id="cb40-77"><a href="#cb40-77" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-78"><a href="#cb40-78" aria-hidden="true" tabindex="-1"></a><span class="fu">### Specify Variables to Impute</span></span>
-<span id="cb40-79"><a href="#cb40-79" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-82"><a href="#cb40-82" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-83"><a href="#cb40-83" aria-hidden="true" tabindex="-1"></a>varsToImpute <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"ses"</span>,<span class="st">"sleep"</span>,<span class="st">"depression"</span>,<span class="st">"anxiety"</span>)</span>
-<span id="cb40-84"><a href="#cb40-84" aria-hidden="true" tabindex="-1"></a>Y <span class="ot">&lt;-</span> varsToImpute</span>
-<span id="cb40-85"><a href="#cb40-85" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-86"><a href="#cb40-86" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-87"><a href="#cb40-87" aria-hidden="true" tabindex="-1"></a><span class="fu">### Specify Number of Imputations</span></span>
-<span id="cb40-88"><a href="#cb40-88" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-91"><a href="#cb40-91" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-92"><a href="#cb40-92" aria-hidden="true" tabindex="-1"></a>numImputations <span class="ot">&lt;-</span> <span class="dv">5</span> <span class="co"># generally use 100 imputations; this example uses 5 for speed</span></span>
-<span id="cb40-93"><a href="#cb40-93" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-94"><a href="#cb40-94" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-95"><a href="#cb40-95" aria-hidden="true" tabindex="-1"></a><span class="fu">### Detect Cores</span></span>
-<span id="cb40-96"><a href="#cb40-96" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-99"><a href="#cb40-99" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-100"><a href="#cb40-100" aria-hidden="true" tabindex="-1"></a><span class="co">#| include: false</span></span>
-<span id="cb40-101"><a href="#cb40-101" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-102"><a href="#cb40-102" aria-hidden="true" tabindex="-1"></a>num_cores <span class="ot">&lt;-</span> parallelly<span class="sc">::</span><span class="fu">availableCores</span>()</span>
-<span id="cb40-103"><a href="#cb40-103" aria-hidden="true" tabindex="-1"></a>num_true_cores <span class="ot">&lt;-</span> parallelly<span class="sc">::</span><span class="fu">availableCores</span>(<span class="at">logical =</span> <span class="cn">FALSE</span>)</span>
-<span id="cb40-104"><a href="#cb40-104" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-105"><a href="#cb40-105" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-108"><a href="#cb40-108" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-109"><a href="#cb40-109" aria-hidden="true" tabindex="-1"></a><span class="co">#| eval: false</span></span>
-<span id="cb40-110"><a href="#cb40-110" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-111"><a href="#cb40-111" aria-hidden="true" tabindex="-1"></a>num_cores <span class="ot">&lt;-</span> parallelly<span class="sc">::</span><span class="fu">availableCores</span>(<span class="at">omit =</span> <span class="dv">1</span>)</span>
-<span id="cb40-112"><a href="#cb40-112" aria-hidden="true" tabindex="-1"></a>num_true_cores <span class="ot">&lt;-</span> parallelly<span class="sc">::</span><span class="fu">availableCores</span>(<span class="at">logical =</span> <span class="cn">FALSE</span>, <span class="at">omit =</span> <span class="dv">1</span>)</span>
-<span id="cb40-113"><a href="#cb40-113" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-114"><a href="#cb40-114" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-115"><a href="#cb40-115" aria-hidden="true" tabindex="-1"></a><span class="fu">### Specifying the Imputation Method</span></span>
-<span id="cb40-116"><a href="#cb40-116" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-117"><a href="#cb40-117" aria-hidden="true" tabindex="-1"></a>You can specify any of various methods to impute each variable.</span>
-<span id="cb40-118"><a href="#cb40-118" aria-hidden="true" tabindex="-1"></a>In this case, we use a multilevel imputation (to account for longitudinal data) form of predictive mean matching (<span class="in">`2l.pmm`</span> from the <span class="in">`miceadds`</span> package).</span>
-<span id="cb40-119"><a href="#cb40-119" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-122"><a href="#cb40-122" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-123"><a href="#cb40-123" aria-hidden="true" tabindex="-1"></a>imputationMethods <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">make.method</span>(mydata_long)</span>
-<span id="cb40-124"><a href="#cb40-124" aria-hidden="true" tabindex="-1"></a>imputationMethods[<span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(imputationMethods)] <span class="ot">&lt;-</span> <span class="st">""</span></span>
-<span id="cb40-125"><a href="#cb40-125" aria-hidden="true" tabindex="-1"></a>imputationMethods[Y] <span class="ot">&lt;-</span> <span class="st">"2l.pmm"</span> <span class="co"># specify the imputation method here; this can differ by outcome variable</span></span>
-<span id="cb40-126"><a href="#cb40-126" aria-hidden="true" tabindex="-1"></a>imputationMethods</span>
-<span id="cb40-127"><a href="#cb40-127" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-128"><a href="#cb40-128" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-129"><a href="#cb40-129" aria-hidden="true" tabindex="-1"></a><span class="fu">### Specifying the Predictor Matrix</span></span>
-<span id="cb40-130"><a href="#cb40-130" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-131"><a href="#cb40-131" aria-hidden="true" tabindex="-1"></a>A predictor matrix is a matrix of values, where:</span>
-<span id="cb40-132"><a href="#cb40-132" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-133"><a href="#cb40-133" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>columns with non-zero values are predictors of the variable specified in the given row</span>
-<span id="cb40-134"><a href="#cb40-134" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>the diagonal of the predictor matrix should be zero because a variable cannot predict itself</span>
-<span id="cb40-135"><a href="#cb40-135" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-136"><a href="#cb40-136" aria-hidden="true" tabindex="-1"></a>The values are:</span>
-<span id="cb40-137"><a href="#cb40-137" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-138"><a href="#cb40-138" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>NOT a predictor of the outcome: <span class="in">`0`</span></span>
-<span id="cb40-139"><a href="#cb40-139" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>cluster variable: <span class="in">`-2`</span></span>
-<span id="cb40-140"><a href="#cb40-140" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>fixed effect of predictor: <span class="in">`1`</span></span>
-<span id="cb40-141"><a href="#cb40-141" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>fixed effect and random effect of predictor: <span class="in">`2`</span></span>
-<span id="cb40-142"><a href="#cb40-142" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>include cluster mean of predictor in addition to fixed effect of predictor: <span class="in">`3`</span></span>
-<span id="cb40-143"><a href="#cb40-143" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>include cluster mean of predictor in addition to fixed effect and random effect of predictor: <span class="in">`4`</span></span>
-<span id="cb40-144"><a href="#cb40-144" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-147"><a href="#cb40-147" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-148"><a href="#cb40-148" aria-hidden="true" tabindex="-1"></a>predictorMatrix <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">make.predictorMatrix</span>(mydata_long)</span>
-<span id="cb40-149"><a href="#cb40-149" aria-hidden="true" tabindex="-1"></a>predictorMatrix[<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(predictorMatrix), <span class="dv">1</span><span class="sc">:</span><span class="fu">ncol</span>(predictorMatrix)] <span class="ot">&lt;-</span> <span class="dv">0</span> <span class="co"># make everything zero by default to manually specify all predictors used for imputation</span></span>
-<span id="cb40-150"><a href="#cb40-150" aria-hidden="true" tabindex="-1"></a>predictorMatrix[Y, <span class="st">"ID"</span>] <span class="ot">&lt;-</span> (<span class="sc">-</span><span class="dv">2</span>) <span class="co"># cluster variable</span></span>
-<span id="cb40-151"><a href="#cb40-151" aria-hidden="true" tabindex="-1"></a>predictorMatrix[Y, <span class="st">"age"</span>] <span class="ot">&lt;-</span> <span class="dv">2</span> <span class="co"># random effect predictor</span></span>
-<span id="cb40-152"><a href="#cb40-152" aria-hidden="true" tabindex="-1"></a>predictorMatrix[Y, <span class="st">"sexMale"</span>] <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="co"># fixed effect predictor</span></span>
-<span id="cb40-153"><a href="#cb40-153" aria-hidden="true" tabindex="-1"></a>predictorMatrix[Y, Y] <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="co"># fixed effect predictor; make sure all predictors predict each other</span></span>
-<span id="cb40-154"><a href="#cb40-154" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-155"><a href="#cb40-155" aria-hidden="true" tabindex="-1"></a><span class="fu">diag</span>(predictorMatrix) <span class="ot">&lt;-</span> <span class="dv">0</span> <span class="co"># don't have a variable predicting itself</span></span>
-<span id="cb40-156"><a href="#cb40-156" aria-hidden="true" tabindex="-1"></a>predictorMatrix</span>
-<span id="cb40-157"><a href="#cb40-157" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-158"><a href="#cb40-158" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-159"><a href="#cb40-159" aria-hidden="true" tabindex="-1"></a><span class="fu">## Run Imputation</span></span>
-<span id="cb40-160"><a href="#cb40-160" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-161"><a href="#cb40-161" aria-hidden="true" tabindex="-1"></a><span class="fu">### Sequential Processing</span></span>
-<span id="cb40-162"><a href="#cb40-162" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-165"><a href="#cb40-165" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-166"><a href="#cb40-166" aria-hidden="true" tabindex="-1"></a>mi_mice <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">mice</span>(</span>
-<span id="cb40-167"><a href="#cb40-167" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as.data.frame</span>(mydata_long),</span>
-<span id="cb40-168"><a href="#cb40-168" aria-hidden="true" tabindex="-1"></a>  <span class="at">method =</span> imputationMethods,</span>
-<span id="cb40-169"><a href="#cb40-169" aria-hidden="true" tabindex="-1"></a>  <span class="at">predictorMatrix =</span> predictorMatrix,</span>
-<span id="cb40-170"><a href="#cb40-170" aria-hidden="true" tabindex="-1"></a>  <span class="at">m =</span> numImputations,</span>
-<span id="cb40-171"><a href="#cb40-171" aria-hidden="true" tabindex="-1"></a>  <span class="at">maxit =</span> <span class="dv">5</span>, <span class="co"># generally use 100 maximum iterations; this example uses 5 for speed</span></span>
-<span id="cb40-172"><a href="#cb40-172" aria-hidden="true" tabindex="-1"></a>  <span class="at">seed =</span> <span class="dv">52242</span>)</span>
-<span id="cb40-173"><a href="#cb40-173" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-174"><a href="#cb40-174" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-175"><a href="#cb40-175" aria-hidden="true" tabindex="-1"></a><span class="fu">### Parallel Processing</span></span>
-<span id="cb40-176"><a href="#cb40-176" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-179"><a href="#cb40-179" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-180"><a href="#cb40-180" aria-hidden="true" tabindex="-1"></a>future<span class="sc">::</span><span class="fu">plan</span>(</span>
-<span id="cb40-181"><a href="#cb40-181" aria-hidden="true" tabindex="-1"></a>  multisession,</span>
-<span id="cb40-182"><a href="#cb40-182" aria-hidden="true" tabindex="-1"></a>  <span class="at">workers =</span> numCores)</span>
-<span id="cb40-183"><a href="#cb40-183" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-184"><a href="#cb40-184" aria-hidden="true" tabindex="-1"></a>mi_parallel_mice <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">mice</span>(</span>
-<span id="cb40-185"><a href="#cb40-185" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as.data.frame</span>(mydata_long),</span>
-<span id="cb40-186"><a href="#cb40-186" aria-hidden="true" tabindex="-1"></a>  <span class="at">method =</span> imputationMethods,</span>
-<span id="cb40-187"><a href="#cb40-187" aria-hidden="true" tabindex="-1"></a>  <span class="at">predictorMatrix =</span> predictorMatrix,</span>
-<span id="cb40-188"><a href="#cb40-188" aria-hidden="true" tabindex="-1"></a>  <span class="at">m =</span> numImputations,</span>
-<span id="cb40-189"><a href="#cb40-189" aria-hidden="true" tabindex="-1"></a>  <span class="at">maxit =</span> <span class="dv">5</span>, <span class="co"># generally use 100 maximum iterations; this example uses 5 for speed</span></span>
-<span id="cb40-190"><a href="#cb40-190" aria-hidden="true" tabindex="-1"></a>  <span class="at">seed =</span> <span class="dv">52242</span>,</span>
-<span id="cb40-191"><a href="#cb40-191" aria-hidden="true" tabindex="-1"></a>  <span class="at">future =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb40-192"><a href="#cb40-192" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-193"><a href="#cb40-193" aria-hidden="true" tabindex="-1"></a>mi_parallel_mice<span class="sc">$</span>future[<span class="fu">c</span>(<span class="st">"plan"</span>, <span class="st">"workers"</span>)]</span>
-<span id="cb40-194"><a href="#cb40-194" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-195"><a href="#cb40-195" aria-hidden="true" tabindex="-1"></a>future<span class="sc">::</span><span class="fu">plan</span>(multisession)</span>
-<span id="cb40-196"><a href="#cb40-196" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-197"><a href="#cb40-197" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-198"><a href="#cb40-198" aria-hidden="true" tabindex="-1"></a><span class="fu">## Imputation Diagnostics</span></span>
-<span id="cb40-199"><a href="#cb40-199" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-200"><a href="#cb40-200" aria-hidden="true" tabindex="-1"></a><span class="fu">### Logged Events</span></span>
-<span id="cb40-201"><a href="#cb40-201" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-204"><a href="#cb40-204" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-205"><a href="#cb40-205" aria-hidden="true" tabindex="-1"></a>mi_mice<span class="sc">$</span>loggedEvents</span>
-<span id="cb40-206"><a href="#cb40-206" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-207"><a href="#cb40-207" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-208"><a href="#cb40-208" aria-hidden="true" tabindex="-1"></a><span class="fu">### Trace Plots</span></span>
-<span id="cb40-209"><a href="#cb40-209" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-210"><a href="#cb40-210" aria-hidden="true" tabindex="-1"></a>On convergence, the streams of the trace plots should intermingle and be free of any trend (at the later iterations).</span>
-<span id="cb40-211"><a href="#cb40-211" aria-hidden="true" tabindex="-1"></a>Convergence is diagnosed when the variance between different sequences is no larger than the variance within each individual sequence.</span>
-<span id="cb40-212"><a href="#cb40-212" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-213"><a href="#cb40-213" aria-hidden="true" tabindex="-1"></a><span class="ot">&lt;https://stefvanbuuren.name/fimd/sec-algoptions.html&gt;</span> (archived at <span class="ot">&lt;https://perma.cc/4S54-465R&gt;</span>)</span>
-<span id="cb40-214"><a href="#cb40-214" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-217"><a href="#cb40-217" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-218"><a href="#cb40-218" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(mi_mice)</span>
-<span id="cb40-219"><a href="#cb40-219" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-220"><a href="#cb40-220" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-221"><a href="#cb40-221" aria-hidden="true" tabindex="-1"></a><span class="fu">### Density Plots</span></span>
-<span id="cb40-222"><a href="#cb40-222" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-225"><a href="#cb40-225" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-226"><a href="#cb40-226" aria-hidden="true" tabindex="-1"></a>mice<span class="sc">::</span><span class="fu">densityplot</span>(mi_mice)</span>
-<span id="cb40-227"><a href="#cb40-227" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-228"><a href="#cb40-228" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-229"><a href="#cb40-229" aria-hidden="true" tabindex="-1"></a><span class="fu">### Strip Plots</span></span>
-<span id="cb40-230"><a href="#cb40-230" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-233"><a href="#cb40-233" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-234"><a href="#cb40-234" aria-hidden="true" tabindex="-1"></a>mice<span class="sc">::</span><span class="fu">stripplot</span>(mi_mice)</span>
-<span id="cb40-235"><a href="#cb40-235" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-236"><a href="#cb40-236" aria-hidden="true" tabindex="-1"></a>mice<span class="sc">::</span><span class="fu">stripplot</span>(mi_mice, depression <span class="sc">~</span> .imp)</span>
-<span id="cb40-237"><a href="#cb40-237" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-238"><a href="#cb40-238" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-239"><a href="#cb40-239" aria-hidden="true" tabindex="-1"></a><span class="fu">## Post-Processing</span></span>
-<span id="cb40-240"><a href="#cb40-240" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-241"><a href="#cb40-241" aria-hidden="true" tabindex="-1"></a><span class="fu">### Modify/Create New Variables</span></span>
-<span id="cb40-242"><a href="#cb40-242" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-245"><a href="#cb40-245" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-246"><a href="#cb40-246" aria-hidden="true" tabindex="-1"></a>mi_mice_long <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">complete</span>( <span class="co"># return the completed (imputed) data</span></span>
-<span id="cb40-247"><a href="#cb40-247" aria-hidden="true" tabindex="-1"></a>  mi_mice,</span>
-<span id="cb40-248"><a href="#cb40-248" aria-hidden="true" tabindex="-1"></a>  <span class="at">action =</span> <span class="st">"long"</span>,</span>
-<span id="cb40-249"><a href="#cb40-249" aria-hidden="true" tabindex="-1"></a>  <span class="at">include =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb40-250"><a href="#cb40-250" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-251"><a href="#cb40-251" aria-hidden="true" tabindex="-1"></a>mi_mice_long <span class="ot">&lt;-</span> mi_mice_long <span class="sc">|&gt;</span> <span class="co"># long form for mixed-effects modeling</span></span>
-<span id="cb40-252"><a href="#cb40-252" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(ID, .imp) <span class="sc">|&gt;</span></span>
-<span id="cb40-253"><a href="#cb40-253" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
-<span id="cb40-254"><a href="#cb40-254" aria-hidden="true" tabindex="-1"></a>    <span class="at">sexFactor =</span> <span class="fu">factor</span>(sex),</span>
-<span id="cb40-255"><a href="#cb40-255" aria-hidden="true" tabindex="-1"></a>    <span class="at">ageCentered =</span> age <span class="sc">-</span> <span class="fu">min</span>(age, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb40-256"><a href="#cb40-256" aria-hidden="true" tabindex="-1"></a>    <span class="at">ageCenteredSquared =</span> ageCentered <span class="sc">^</span> <span class="dv">2</span>,</span>
-<span id="cb40-257"><a href="#cb40-257" aria-hidden="true" tabindex="-1"></a>    <span class="at">ses_personMean =</span> <span class="fu">mean</span>(ses, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb40-258"><a href="#cb40-258" aria-hidden="true" tabindex="-1"></a>    <span class="at">ses_personMeanCentered =</span> ses <span class="sc">-</span> ses_personMean,</span>
-<span id="cb40-259"><a href="#cb40-259" aria-hidden="true" tabindex="-1"></a>    <span class="at">sleep_personMean =</span> <span class="fu">mean</span>(sleep, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb40-260"><a href="#cb40-260" aria-hidden="true" tabindex="-1"></a>    <span class="at">sleep_personMeanCentered =</span> sleep <span class="sc">-</span> sleep_personMean,</span>
-<span id="cb40-261"><a href="#cb40-261" aria-hidden="true" tabindex="-1"></a>    <span class="at">depression_personMean =</span> <span class="fu">mean</span>(depression, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb40-262"><a href="#cb40-262" aria-hidden="true" tabindex="-1"></a>    <span class="at">depression_personMeanCentered =</span> depression <span class="sc">-</span> depression_personMean,</span>
-<span id="cb40-263"><a href="#cb40-263" aria-hidden="true" tabindex="-1"></a>    <span class="at">anxiety_personMean =</span> <span class="fu">mean</span>(anxiety, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb40-264"><a href="#cb40-264" aria-hidden="true" tabindex="-1"></a>    <span class="at">anxiety_personMeanCentered =</span> anxiety <span class="sc">-</span> anxiety_personMean,</span>
-<span id="cb40-265"><a href="#cb40-265" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb40-266"><a href="#cb40-266" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>()</span>
-<span id="cb40-267"><a href="#cb40-267" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-268"><a href="#cb40-268" aria-hidden="true" tabindex="-1"></a>mi_mice_wide <span class="ot">&lt;-</span> mi_mice_long <span class="sc">|&gt;</span> <span class="co"># wide form for structural equation modeling: widen by time</span></span>
-<span id="cb40-269"><a href="#cb40-269" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span>.id, <span class="sc">-</span>age, <span class="sc">-</span>ageCentered, <span class="sc">-</span>ageCenteredSquared) <span class="sc">|&gt;</span> <span class="co"># drop time-varying variables</span></span>
-<span id="cb40-270"><a href="#cb40-270" aria-hidden="true" tabindex="-1"></a>  tidyr<span class="sc">::</span><span class="fu">pivot_wider</span>(</span>
-<span id="cb40-271"><a href="#cb40-271" aria-hidden="true" tabindex="-1"></a>    <span class="at">names_from  =</span> timepoint,</span>
-<span id="cb40-272"><a href="#cb40-272" aria-hidden="true" tabindex="-1"></a>    <span class="at">values_from =</span> <span class="fu">c</span>(ses, ses_personMeanCentered, sleep, sleep_personMeanCentered, depression, depression_personMeanCentered, anxiety, anxiety_personMeanCentered)</span>
-<span id="cb40-273"><a href="#cb40-273" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb40-274"><a href="#cb40-274" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-275"><a href="#cb40-275" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-276"><a href="#cb40-276" aria-hidden="true" tabindex="-1"></a><span class="fu">### Convert to `mids` object</span></span>
-<span id="cb40-277"><a href="#cb40-277" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-280"><a href="#cb40-280" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-281"><a href="#cb40-281" aria-hidden="true" tabindex="-1"></a>mi_mice_long_mids <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">as.mids</span>(mi_mice_long)</span>
-<span id="cb40-282"><a href="#cb40-282" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-283"><a href="#cb40-283" aria-hidden="true" tabindex="-1"></a>mi_mice_wide_mids <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">as.mids</span>(mi_mice_wide)</span>
-<span id="cb40-284"><a href="#cb40-284" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-285"><a href="#cb40-285" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-286"><a href="#cb40-286" aria-hidden="true" tabindex="-1"></a><span class="fu">## Fit Models to Multiple Imputed Data</span></span>
-<span id="cb40-287"><a href="#cb40-287" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-288"><a href="#cb40-288" aria-hidden="true" tabindex="-1"></a><span class="fu">### Mixed-Effects Models</span></span>
-<span id="cb40-289"><a href="#cb40-289" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-290"><a href="#cb40-290" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Fit Model</span></span>
-<span id="cb40-291"><a href="#cb40-291" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-294"><a href="#cb40-294" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-295"><a href="#cb40-295" aria-hidden="true" tabindex="-1"></a>linearGCM_mice <span class="ot">&lt;-</span> <span class="fu">with</span>(</span>
-<span id="cb40-296"><a href="#cb40-296" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> mi_mice_long_mids,</span>
-<span id="cb40-297"><a href="#cb40-297" aria-hidden="true" tabindex="-1"></a>  <span class="at">expr =</span> lmerTest<span class="sc">::</span><span class="fu">lmer</span>(</span>
-<span id="cb40-298"><a href="#cb40-298" aria-hidden="true" tabindex="-1"></a>    <span class="at">formula =</span> depression <span class="sc">~</span> sexFactor <span class="sc">+</span> ageCentered <span class="sc">+</span> sexFactor<span class="sc">:</span>ageCentered <span class="sc">+</span> </span>
-<span id="cb40-299"><a href="#cb40-299" aria-hidden="true" tabindex="-1"></a>      sleep <span class="sc">+</span> sleep<span class="sc">:</span>ageCentered <span class="sc">+</span> sexFactor<span class="sc">:</span>sleep <span class="sc">+</span> sexFactor<span class="sc">:</span>sleep<span class="sc">:</span>ageCentered <span class="sc">+</span> </span>
-<span id="cb40-300"><a href="#cb40-300" aria-hidden="true" tabindex="-1"></a>      (<span class="dv">1</span> <span class="sc">+</span> ageCentered <span class="sc">|</span> ID), <span class="co"># random intercepts and slopes; sex as a fixed-effect predictor of the intercepts and slopes</span></span>
-<span id="cb40-301"><a href="#cb40-301" aria-hidden="true" tabindex="-1"></a>  )</span>
-<span id="cb40-302"><a href="#cb40-302" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb40-303"><a href="#cb40-303" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-304"><a href="#cb40-304" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-305"><a href="#cb40-305" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Model Summary</span></span>
-<span id="cb40-306"><a href="#cb40-306" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-309"><a href="#cb40-309" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-310"><a href="#cb40-310" aria-hidden="true" tabindex="-1"></a>linearGCM_mice</span>
-<span id="cb40-311"><a href="#cb40-311" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-312"><a href="#cb40-312" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-313"><a href="#cb40-313" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Column label <span class="pp">|</span> Definition                                                          <span class="pp">|</span></span>
-<span id="cb40-314"><a href="#cb40-314" aria-hidden="true" tabindex="-1"></a><span class="pp">|:-------------|:--------------------------------------------------------------------|</span></span>
-<span id="cb40-315"><a href="#cb40-315" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`m`</span>          <span class="pp">|</span> Number of imputations                                               <span class="pp">|</span></span>
-<span id="cb40-316"><a href="#cb40-316" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`estimate`</span>   <span class="pp">|</span> Pooled complete data estimate                                       <span class="pp">|</span></span>
-<span id="cb40-317"><a href="#cb40-317" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`ubar`</span>       <span class="pp">|</span> Within-imputation variance of <span class="in">`estimate`</span>                            <span class="pp">|</span></span>
-<span id="cb40-318"><a href="#cb40-318" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`b`</span>          <span class="pp">|</span> Between-imputation variance of <span class="in">`estimate`</span>                           <span class="pp">|</span></span>
-<span id="cb40-319"><a href="#cb40-319" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`t`</span>          <span class="pp">|</span> Total variance, of <span class="in">`estimate`</span>                                       <span class="pp">|</span></span>
-<span id="cb40-320"><a href="#cb40-320" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`dfcom`</span>      <span class="pp">|</span> Degrees of freedom in complete data                                 <span class="pp">|</span></span>
-<span id="cb40-321"><a href="#cb40-321" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`df`</span>         <span class="pp">|</span> Residual degrees of freedom for hypothesis testing of $t$-statistic <span class="pp">|</span></span>
-<span id="cb40-322"><a href="#cb40-322" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`riv`</span>        <span class="pp">|</span> Relative increase in variance due to nonresponse                    <span class="pp">|</span></span>
-<span id="cb40-323"><a href="#cb40-323" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`lambda`</span>     <span class="pp">|</span> Proportion of total variance due to missingness                     <span class="pp">|</span></span>
-<span id="cb40-324"><a href="#cb40-324" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`fmi`</span>        <span class="pp">|</span> Fraction of missing information                                     <span class="pp">|</span></span>
-<span id="cb40-325"><a href="#cb40-325" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-326"><a href="#cb40-326" aria-hidden="true" tabindex="-1"></a>: Elements of pooled object {#tbl-pooledObjects}</span>
-<span id="cb40-327"><a href="#cb40-327" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-330"><a href="#cb40-330" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-331"><a href="#cb40-331" aria-hidden="true" tabindex="-1"></a>linearGCM_mice_pooled <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">pool</span>(linearGCM_mice)</span>
-<span id="cb40-332"><a href="#cb40-332" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-333"><a href="#cb40-333" aria-hidden="true" tabindex="-1"></a>linearGCM_mice_pooled</span>
-<span id="cb40-334"><a href="#cb40-334" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(linearGCM_mice_pooled)</span>
-<span id="cb40-335"><a href="#cb40-335" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-336"><a href="#cb40-336" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-337"><a href="#cb40-337" aria-hidden="true" tabindex="-1"></a><span class="fu">### Structural Equation Models</span></span>
-<span id="cb40-338"><a href="#cb40-338" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-339"><a href="#cb40-339" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Model Syntax</span></span>
-<span id="cb40-340"><a href="#cb40-340" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-343"><a href="#cb40-343" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-344"><a href="#cb40-344" aria-hidden="true" tabindex="-1"></a>linearGCM_syntax <span class="ot">&lt;-</span> <span class="st">'</span></span>
-<span id="cb40-345"><a href="#cb40-345" aria-hidden="true" tabindex="-1"></a><span class="st">  # Intercept and slope</span></span>
-<span id="cb40-346"><a href="#cb40-346" aria-hidden="true" tabindex="-1"></a><span class="st">  intercept =~ 1*depression_1 + 1*depression_2 + 1*depression_3 + 1*depression_4</span></span>
-<span id="cb40-347"><a href="#cb40-347" aria-hidden="true" tabindex="-1"></a><span class="st">  slope =~ 0*depression_1 + 1*depression_2 + 2*depression_3 + 3*depression_4</span></span>
-<span id="cb40-348"><a href="#cb40-348" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-349"><a href="#cb40-349" aria-hidden="true" tabindex="-1"></a><span class="st">  # Regression paths</span></span>
-<span id="cb40-350"><a href="#cb40-350" aria-hidden="true" tabindex="-1"></a><span class="st">  intercept ~ sexMale</span></span>
-<span id="cb40-351"><a href="#cb40-351" aria-hidden="true" tabindex="-1"></a><span class="st">  slope ~ sexMale</span></span>
-<span id="cb40-352"><a href="#cb40-352" aria-hidden="true" tabindex="-1"></a><span class="st">  </span></span>
-<span id="cb40-353"><a href="#cb40-353" aria-hidden="true" tabindex="-1"></a><span class="st">  # Time-varying covariates</span></span>
-<span id="cb40-354"><a href="#cb40-354" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_1 ~ sleep_1</span></span>
-<span id="cb40-355"><a href="#cb40-355" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_2 ~ sleep_2</span></span>
-<span id="cb40-356"><a href="#cb40-356" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_3 ~ sleep_3</span></span>
-<span id="cb40-357"><a href="#cb40-357" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_4 ~ sleep_4</span></span>
-<span id="cb40-358"><a href="#cb40-358" aria-hidden="true" tabindex="-1"></a><span class="st">  </span></span>
-<span id="cb40-359"><a href="#cb40-359" aria-hidden="true" tabindex="-1"></a><span class="st">  # Constrain observed intercepts to zero</span></span>
-<span id="cb40-360"><a href="#cb40-360" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_1 ~ 0</span></span>
-<span id="cb40-361"><a href="#cb40-361" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_2 ~ 0</span></span>
-<span id="cb40-362"><a href="#cb40-362" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_3 ~ 0</span></span>
-<span id="cb40-363"><a href="#cb40-363" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_4 ~ 0</span></span>
-<span id="cb40-364"><a href="#cb40-364" aria-hidden="true" tabindex="-1"></a><span class="st">  </span></span>
-<span id="cb40-365"><a href="#cb40-365" aria-hidden="true" tabindex="-1"></a><span class="st">  # Estimate mean of intercept and slope</span></span>
-<span id="cb40-366"><a href="#cb40-366" aria-hidden="true" tabindex="-1"></a><span class="st">  intercept ~ 1</span></span>
-<span id="cb40-367"><a href="#cb40-367" aria-hidden="true" tabindex="-1"></a><span class="st">  slope ~ 1</span></span>
-<span id="cb40-368"><a href="#cb40-368" aria-hidden="true" tabindex="-1"></a><span class="st">'</span></span>
-<span id="cb40-369"><a href="#cb40-369" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-370"><a href="#cb40-370" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-371"><a href="#cb40-371" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Fit Model</span></span>
-<span id="cb40-372"><a href="#cb40-372" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-375"><a href="#cb40-375" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-376"><a href="#cb40-376" aria-hidden="true" tabindex="-1"></a>linearGCM_fit_mice <span class="ot">&lt;-</span> lavaan.mi<span class="sc">::</span><span class="fu">sem.mi</span>(</span>
-<span id="cb40-377"><a href="#cb40-377" aria-hidden="true" tabindex="-1"></a>  linearGCM_syntax,</span>
-<span id="cb40-378"><a href="#cb40-378" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> mi_mice_wide_mids,</span>
-<span id="cb40-379"><a href="#cb40-379" aria-hidden="true" tabindex="-1"></a>  <span class="at">missing =</span> <span class="st">"ML"</span>, <span class="co"># FIML</span></span>
-<span id="cb40-380"><a href="#cb40-380" aria-hidden="true" tabindex="-1"></a>  <span class="at">estimator =</span> <span class="st">"MLR"</span>, <span class="co"># Huber-White robust standard errors (for heteroscedasticity and nonnormally distributed residuals)</span></span>
-<span id="cb40-381"><a href="#cb40-381" aria-hidden="true" tabindex="-1"></a>  <span class="at">meanstructure =</span> <span class="cn">TRUE</span> <span class="co"># estimate means/intercepts</span></span>
-<span id="cb40-382"><a href="#cb40-382" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb40-383"><a href="#cb40-383" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
-<span id="cb40-384"><a href="#cb40-384" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-385"><a href="#cb40-385" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Model Summary</span></span>
-<span id="cb40-386"><a href="#cb40-386" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb40-389"><a href="#cb40-389" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
-<span id="cb40-390"><a href="#cb40-390" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(</span>
-<span id="cb40-391"><a href="#cb40-391" aria-hidden="true" tabindex="-1"></a>  linearGCM_fit_mice,</span>
-<span id="cb40-392"><a href="#cb40-392" aria-hidden="true" tabindex="-1"></a>  <span class="at">fit_measures =</span> <span class="cn">TRUE</span>,</span>
-<span id="cb40-393"><a href="#cb40-393" aria-hidden="true" tabindex="-1"></a>  <span class="at">standardized =</span> <span class="cn">TRUE</span>,</span>
-<span id="cb40-394"><a href="#cb40-394" aria-hidden="true" tabindex="-1"></a>  <span class="at">rsquare =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb40-395"><a href="#cb40-395" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb38" data-shortcodes="false"><pre class="sourceCode markdown code-with-copy"><code class="sourceCode markdown"><span id="cb38-1"><a href="#cb38-1" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb38-2"><a href="#cb38-2" aria-hidden="true" tabindex="-1"></a><span class="an">title:</span><span class="co"> "Missing Data"</span></span>
+<span id="cb38-3"><a href="#cb38-3" aria-hidden="true" tabindex="-1"></a><span class="co">---</span></span>
+<span id="cb38-4"><a href="#cb38-4" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-5"><a href="#cb38-5" aria-hidden="true" tabindex="-1"></a><span class="fu"># Preamble</span></span>
+<span id="cb38-6"><a href="#cb38-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-9"><a href="#cb38-9" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-10"><a href="#cb38-10" aria-hidden="true" tabindex="-1"></a><span class="co">#| include: false</span></span>
+<span id="cb38-11"><a href="#cb38-11" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-12"><a href="#cb38-12" aria-hidden="true" tabindex="-1"></a><span class="fu">options</span>(<span class="at">scipen =</span> <span class="dv">999</span>) <span class="co"># suppress scientific notation</span></span>
+<span id="cb38-13"><a href="#cb38-13" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-14"><a href="#cb38-14" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-15"><a href="#cb38-15" aria-hidden="true" tabindex="-1"></a><span class="fu">## Load Libraries</span></span>
+<span id="cb38-16"><a href="#cb38-16" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-19"><a href="#cb38-19" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-20"><a href="#cb38-20" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"mice"</span>)</span>
+<span id="cb38-21"><a href="#cb38-21" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"miceadds"</span>)</span>
+<span id="cb38-22"><a href="#cb38-22" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"micemd"</span>)</span>
+<span id="cb38-23"><a href="#cb38-23" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"lme4"</span>)</span>
+<span id="cb38-24"><a href="#cb38-24" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"lmerTest"</span>)</span>
+<span id="cb38-25"><a href="#cb38-25" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"broom.mixed"</span>)</span>
+<span id="cb38-26"><a href="#cb38-26" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"lavaan"</span>)</span>
+<span id="cb38-27"><a href="#cb38-27" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"lavaan.mi"</span>)</span>
+<span id="cb38-28"><a href="#cb38-28" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"psych"</span>)</span>
+<span id="cb38-29"><a href="#cb38-29" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"parallelly"</span>)</span>
+<span id="cb38-30"><a href="#cb38-30" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"future"</span>)</span>
+<span id="cb38-31"><a href="#cb38-31" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"future.apply"</span>)</span>
+<span id="cb38-32"><a href="#cb38-32" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(<span class="st">"tidyverse"</span>)</span>
+<span id="cb38-33"><a href="#cb38-33" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-34"><a href="#cb38-34" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-35"><a href="#cb38-35" aria-hidden="true" tabindex="-1"></a><span class="fu">## Load Data</span></span>
+<span id="cb38-36"><a href="#cb38-36" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-37"><a href="#cb38-37" aria-hidden="true" tabindex="-1"></a>The data for this example were <span class="co">[</span><span class="ot">simulated</span><span class="co">](simulate-data.qmd)</span>:</span>
+<span id="cb38-38"><a href="#cb38-38" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-41"><a href="#cb38-41" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-42"><a href="#cb38-42" aria-hidden="true" tabindex="-1"></a>mydata_long <span class="ot">&lt;-</span> <span class="fu">read.csv</span>(<span class="st">"./data/mydata_long.csv"</span>)</span>
+<span id="cb38-43"><a href="#cb38-43" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-44"><a href="#cb38-44" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-45"><a href="#cb38-45" aria-hidden="true" tabindex="-1"></a><span class="fu"># Full Information Maximum Likelihood {#sec-fiml}</span></span>
+<span id="cb38-46"><a href="#cb38-46" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-47"><a href="#cb38-47" aria-hidden="true" tabindex="-1"></a>For examples using full information maximum likelihood (FIML), see examples of structural equation models <span class="co">[</span><span class="ot">here</span><span class="co">](structural-equation-models.qmd)</span>.</span>
+<span id="cb38-48"><a href="#cb38-48" aria-hidden="true" tabindex="-1"></a>You can include cases with missingness on predictors by specifying <span class="in">`fixed_x = FALSE`</span>.</span>
+<span id="cb38-49"><a href="#cb38-49" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-50"><a href="#cb38-50" aria-hidden="true" tabindex="-1"></a><span class="fu"># Multiple Imputation {#sec-multipleImputation}</span></span>
+<span id="cb38-51"><a href="#cb38-51" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-52"><a href="#cb38-52" aria-hidden="true" tabindex="-1"></a><span class="fu">## Describe Missing Data</span></span>
+<span id="cb38-53"><a href="#cb38-53" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-56"><a href="#cb38-56" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-57"><a href="#cb38-57" aria-hidden="true" tabindex="-1"></a>psych<span class="sc">::</span><span class="fu">describe</span>(mydata_long)</span>
+<span id="cb38-58"><a href="#cb38-58" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-59"><a href="#cb38-59" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-62"><a href="#cb38-62" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-63"><a href="#cb38-63" aria-hidden="true" tabindex="-1"></a>mice<span class="sc">::</span><span class="fu">md.pattern</span>(mydata_long, <span class="at">rotate.names =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-64"><a href="#cb38-64" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-65"><a href="#cb38-65" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-66"><a href="#cb38-66" aria-hidden="true" tabindex="-1"></a><span class="fu">## Pre-Imputation Setup</span></span>
+<span id="cb38-67"><a href="#cb38-67" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-68"><a href="#cb38-68" aria-hidden="true" tabindex="-1"></a><span class="fu">### Specify Variables to Impute</span></span>
+<span id="cb38-69"><a href="#cb38-69" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-72"><a href="#cb38-72" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-73"><a href="#cb38-73" aria-hidden="true" tabindex="-1"></a>varsToImpute <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">"ses"</span>,<span class="st">"sleep"</span>,<span class="st">"depression"</span>,<span class="st">"anxiety"</span>)</span>
+<span id="cb38-74"><a href="#cb38-74" aria-hidden="true" tabindex="-1"></a>Y <span class="ot">&lt;-</span> varsToImpute</span>
+<span id="cb38-75"><a href="#cb38-75" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-76"><a href="#cb38-76" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-77"><a href="#cb38-77" aria-hidden="true" tabindex="-1"></a><span class="fu">### Specify Number of Imputations</span></span>
+<span id="cb38-78"><a href="#cb38-78" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-81"><a href="#cb38-81" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-82"><a href="#cb38-82" aria-hidden="true" tabindex="-1"></a>numImputations <span class="ot">&lt;-</span> <span class="dv">5</span> <span class="co"># generally use 100 imputations; this example uses 5 for speed</span></span>
+<span id="cb38-83"><a href="#cb38-83" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-84"><a href="#cb38-84" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-85"><a href="#cb38-85" aria-hidden="true" tabindex="-1"></a><span class="fu">### Detect Cores</span></span>
+<span id="cb38-86"><a href="#cb38-86" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-89"><a href="#cb38-89" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-90"><a href="#cb38-90" aria-hidden="true" tabindex="-1"></a><span class="co">#| include: false</span></span>
+<span id="cb38-91"><a href="#cb38-91" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-92"><a href="#cb38-92" aria-hidden="true" tabindex="-1"></a>num_cores <span class="ot">&lt;-</span> parallelly<span class="sc">::</span><span class="fu">availableCores</span>()</span>
+<span id="cb38-93"><a href="#cb38-93" aria-hidden="true" tabindex="-1"></a>num_true_cores <span class="ot">&lt;-</span> parallelly<span class="sc">::</span><span class="fu">availableCores</span>(<span class="at">logical =</span> <span class="cn">FALSE</span>)</span>
+<span id="cb38-94"><a href="#cb38-94" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-95"><a href="#cb38-95" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-98"><a href="#cb38-98" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-99"><a href="#cb38-99" aria-hidden="true" tabindex="-1"></a><span class="co">#| eval: false</span></span>
+<span id="cb38-100"><a href="#cb38-100" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-101"><a href="#cb38-101" aria-hidden="true" tabindex="-1"></a>num_cores <span class="ot">&lt;-</span> parallelly<span class="sc">::</span><span class="fu">availableCores</span>(<span class="at">omit =</span> <span class="dv">1</span>)</span>
+<span id="cb38-102"><a href="#cb38-102" aria-hidden="true" tabindex="-1"></a>num_true_cores <span class="ot">&lt;-</span> parallelly<span class="sc">::</span><span class="fu">availableCores</span>(<span class="at">logical =</span> <span class="cn">FALSE</span>, <span class="at">omit =</span> <span class="dv">1</span>)</span>
+<span id="cb38-103"><a href="#cb38-103" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-104"><a href="#cb38-104" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-105"><a href="#cb38-105" aria-hidden="true" tabindex="-1"></a><span class="fu">### Specifying the Imputation Method</span></span>
+<span id="cb38-106"><a href="#cb38-106" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-107"><a href="#cb38-107" aria-hidden="true" tabindex="-1"></a>You can specify any of various methods to impute each variable.</span>
+<span id="cb38-108"><a href="#cb38-108" aria-hidden="true" tabindex="-1"></a>In this case, we use a multilevel imputation (to account for longitudinal data) form of predictive mean matching (<span class="in">`2l.pmm`</span> from the <span class="in">`miceadds`</span> package).</span>
+<span id="cb38-109"><a href="#cb38-109" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-112"><a href="#cb38-112" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-113"><a href="#cb38-113" aria-hidden="true" tabindex="-1"></a>imputationMethods <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">make.method</span>(mydata_long)</span>
+<span id="cb38-114"><a href="#cb38-114" aria-hidden="true" tabindex="-1"></a>imputationMethods[<span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(imputationMethods)] <span class="ot">&lt;-</span> <span class="st">""</span></span>
+<span id="cb38-115"><a href="#cb38-115" aria-hidden="true" tabindex="-1"></a>imputationMethods[Y] <span class="ot">&lt;-</span> <span class="st">"2l.pmm"</span> <span class="co"># specify the imputation method here; this can differ by outcome variable</span></span>
+<span id="cb38-116"><a href="#cb38-116" aria-hidden="true" tabindex="-1"></a>imputationMethods</span>
+<span id="cb38-117"><a href="#cb38-117" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-118"><a href="#cb38-118" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-119"><a href="#cb38-119" aria-hidden="true" tabindex="-1"></a><span class="fu">### Specifying the Predictor Matrix</span></span>
+<span id="cb38-120"><a href="#cb38-120" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-121"><a href="#cb38-121" aria-hidden="true" tabindex="-1"></a>A predictor matrix is a matrix of values, where:</span>
+<span id="cb38-122"><a href="#cb38-122" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-123"><a href="#cb38-123" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>columns with non-zero values are predictors of the variable specified in the given row</span>
+<span id="cb38-124"><a href="#cb38-124" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>the diagonal of the predictor matrix should be zero because a variable cannot predict itself</span>
+<span id="cb38-125"><a href="#cb38-125" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-126"><a href="#cb38-126" aria-hidden="true" tabindex="-1"></a>The values are:</span>
+<span id="cb38-127"><a href="#cb38-127" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-128"><a href="#cb38-128" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>NOT a predictor of the outcome: <span class="in">`0`</span></span>
+<span id="cb38-129"><a href="#cb38-129" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>cluster variable: <span class="in">`-2`</span></span>
+<span id="cb38-130"><a href="#cb38-130" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>fixed effect of predictor: <span class="in">`1`</span></span>
+<span id="cb38-131"><a href="#cb38-131" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>fixed effect and random effect of predictor: <span class="in">`2`</span></span>
+<span id="cb38-132"><a href="#cb38-132" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>include cluster mean of predictor in addition to fixed effect of predictor: <span class="in">`3`</span></span>
+<span id="cb38-133"><a href="#cb38-133" aria-hidden="true" tabindex="-1"></a><span class="ss">- </span>include cluster mean of predictor in addition to fixed effect and random effect of predictor: <span class="in">`4`</span></span>
+<span id="cb38-134"><a href="#cb38-134" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-137"><a href="#cb38-137" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-138"><a href="#cb38-138" aria-hidden="true" tabindex="-1"></a>predictorMatrix <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">make.predictorMatrix</span>(mydata_long)</span>
+<span id="cb38-139"><a href="#cb38-139" aria-hidden="true" tabindex="-1"></a>predictorMatrix[<span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(predictorMatrix), <span class="dv">1</span><span class="sc">:</span><span class="fu">ncol</span>(predictorMatrix)] <span class="ot">&lt;-</span> <span class="dv">0</span> <span class="co"># make everything zero by default to manually specify all predictors used for imputation</span></span>
+<span id="cb38-140"><a href="#cb38-140" aria-hidden="true" tabindex="-1"></a>predictorMatrix[Y, <span class="st">"ID"</span>] <span class="ot">&lt;-</span> (<span class="sc">-</span><span class="dv">2</span>) <span class="co"># cluster variable</span></span>
+<span id="cb38-141"><a href="#cb38-141" aria-hidden="true" tabindex="-1"></a>predictorMatrix[Y, <span class="st">"age"</span>] <span class="ot">&lt;-</span> <span class="dv">2</span> <span class="co"># random effect predictor</span></span>
+<span id="cb38-142"><a href="#cb38-142" aria-hidden="true" tabindex="-1"></a>predictorMatrix[Y, <span class="st">"sexMale"</span>] <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="co"># fixed effect predictor</span></span>
+<span id="cb38-143"><a href="#cb38-143" aria-hidden="true" tabindex="-1"></a>predictorMatrix[Y, Y] <span class="ot">&lt;-</span> <span class="dv">1</span> <span class="co"># fixed effect predictor; make sure all predictors predict each other</span></span>
+<span id="cb38-144"><a href="#cb38-144" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-145"><a href="#cb38-145" aria-hidden="true" tabindex="-1"></a><span class="fu">diag</span>(predictorMatrix) <span class="ot">&lt;-</span> <span class="dv">0</span> <span class="co"># don't have a variable predicting itself</span></span>
+<span id="cb38-146"><a href="#cb38-146" aria-hidden="true" tabindex="-1"></a>predictorMatrix</span>
+<span id="cb38-147"><a href="#cb38-147" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-148"><a href="#cb38-148" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-149"><a href="#cb38-149" aria-hidden="true" tabindex="-1"></a><span class="fu">## Run Imputation</span></span>
+<span id="cb38-150"><a href="#cb38-150" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-151"><a href="#cb38-151" aria-hidden="true" tabindex="-1"></a><span class="fu">### Sequential Processing</span></span>
+<span id="cb38-152"><a href="#cb38-152" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-155"><a href="#cb38-155" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-156"><a href="#cb38-156" aria-hidden="true" tabindex="-1"></a>mi_mice <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">mice</span>(</span>
+<span id="cb38-157"><a href="#cb38-157" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as.data.frame</span>(mydata_long),</span>
+<span id="cb38-158"><a href="#cb38-158" aria-hidden="true" tabindex="-1"></a>  <span class="at">method =</span> imputationMethods,</span>
+<span id="cb38-159"><a href="#cb38-159" aria-hidden="true" tabindex="-1"></a>  <span class="at">predictorMatrix =</span> predictorMatrix,</span>
+<span id="cb38-160"><a href="#cb38-160" aria-hidden="true" tabindex="-1"></a>  <span class="at">m =</span> numImputations,</span>
+<span id="cb38-161"><a href="#cb38-161" aria-hidden="true" tabindex="-1"></a>  <span class="at">maxit =</span> <span class="dv">5</span>, <span class="co"># generally use 100 maximum iterations; this example uses 5 for speed</span></span>
+<span id="cb38-162"><a href="#cb38-162" aria-hidden="true" tabindex="-1"></a>  <span class="at">seed =</span> <span class="dv">52242</span>)</span>
+<span id="cb38-163"><a href="#cb38-163" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-164"><a href="#cb38-164" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-165"><a href="#cb38-165" aria-hidden="true" tabindex="-1"></a><span class="fu">### Parallel Processing</span></span>
+<span id="cb38-166"><a href="#cb38-166" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-169"><a href="#cb38-169" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-170"><a href="#cb38-170" aria-hidden="true" tabindex="-1"></a>future<span class="sc">::</span><span class="fu">plan</span>(</span>
+<span id="cb38-171"><a href="#cb38-171" aria-hidden="true" tabindex="-1"></a>  multisession,</span>
+<span id="cb38-172"><a href="#cb38-172" aria-hidden="true" tabindex="-1"></a>  <span class="at">workers =</span> num_cores)</span>
+<span id="cb38-173"><a href="#cb38-173" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-174"><a href="#cb38-174" aria-hidden="true" tabindex="-1"></a>mi_parallel_mice <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">mice</span>(</span>
+<span id="cb38-175"><a href="#cb38-175" aria-hidden="true" tabindex="-1"></a>  <span class="fu">as.data.frame</span>(mydata_long),</span>
+<span id="cb38-176"><a href="#cb38-176" aria-hidden="true" tabindex="-1"></a>  <span class="at">method =</span> imputationMethods,</span>
+<span id="cb38-177"><a href="#cb38-177" aria-hidden="true" tabindex="-1"></a>  <span class="at">predictorMatrix =</span> predictorMatrix,</span>
+<span id="cb38-178"><a href="#cb38-178" aria-hidden="true" tabindex="-1"></a>  <span class="at">m =</span> numImputations,</span>
+<span id="cb38-179"><a href="#cb38-179" aria-hidden="true" tabindex="-1"></a>  <span class="at">maxit =</span> <span class="dv">5</span>, <span class="co"># generally use 100 maximum iterations; this example uses 5 for speed</span></span>
+<span id="cb38-180"><a href="#cb38-180" aria-hidden="true" tabindex="-1"></a>  <span class="at">seed =</span> <span class="dv">52242</span>,</span>
+<span id="cb38-181"><a href="#cb38-181" aria-hidden="true" tabindex="-1"></a>  <span class="at">future =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-182"><a href="#cb38-182" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-183"><a href="#cb38-183" aria-hidden="true" tabindex="-1"></a>mi_parallel_mice<span class="sc">$</span>future[<span class="fu">c</span>(<span class="st">"plan"</span>, <span class="st">"workers"</span>)]</span>
+<span id="cb38-184"><a href="#cb38-184" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-185"><a href="#cb38-185" aria-hidden="true" tabindex="-1"></a>future<span class="sc">::</span><span class="fu">plan</span>(multisession)</span>
+<span id="cb38-186"><a href="#cb38-186" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-187"><a href="#cb38-187" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-188"><a href="#cb38-188" aria-hidden="true" tabindex="-1"></a><span class="fu">## Imputation Diagnostics</span></span>
+<span id="cb38-189"><a href="#cb38-189" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-190"><a href="#cb38-190" aria-hidden="true" tabindex="-1"></a><span class="fu">### Logged Events</span></span>
+<span id="cb38-191"><a href="#cb38-191" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-194"><a href="#cb38-194" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-195"><a href="#cb38-195" aria-hidden="true" tabindex="-1"></a>mi_mice<span class="sc">$</span>loggedEvents</span>
+<span id="cb38-196"><a href="#cb38-196" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-197"><a href="#cb38-197" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-198"><a href="#cb38-198" aria-hidden="true" tabindex="-1"></a><span class="fu">### Trace Plots</span></span>
+<span id="cb38-199"><a href="#cb38-199" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-200"><a href="#cb38-200" aria-hidden="true" tabindex="-1"></a>On convergence, the streams of the trace plots should intermingle and be free of any trend (at the later iterations).</span>
+<span id="cb38-201"><a href="#cb38-201" aria-hidden="true" tabindex="-1"></a>Convergence is diagnosed when the variance between different sequences is no larger than the variance within each individual sequence.</span>
+<span id="cb38-202"><a href="#cb38-202" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-203"><a href="#cb38-203" aria-hidden="true" tabindex="-1"></a><span class="ot">&lt;https://stefvanbuuren.name/fimd/sec-algoptions.html&gt;</span> (archived at <span class="ot">&lt;https://perma.cc/4S54-465R&gt;</span>)</span>
+<span id="cb38-204"><a href="#cb38-204" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-207"><a href="#cb38-207" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-208"><a href="#cb38-208" aria-hidden="true" tabindex="-1"></a><span class="fu">plot</span>(mi_mice)</span>
+<span id="cb38-209"><a href="#cb38-209" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-210"><a href="#cb38-210" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-211"><a href="#cb38-211" aria-hidden="true" tabindex="-1"></a><span class="fu">### Density Plots</span></span>
+<span id="cb38-212"><a href="#cb38-212" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-215"><a href="#cb38-215" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-216"><a href="#cb38-216" aria-hidden="true" tabindex="-1"></a>mice<span class="sc">::</span><span class="fu">densityplot</span>(mi_mice)</span>
+<span id="cb38-217"><a href="#cb38-217" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-218"><a href="#cb38-218" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-219"><a href="#cb38-219" aria-hidden="true" tabindex="-1"></a><span class="fu">### Strip Plots</span></span>
+<span id="cb38-220"><a href="#cb38-220" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-223"><a href="#cb38-223" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-224"><a href="#cb38-224" aria-hidden="true" tabindex="-1"></a>mice<span class="sc">::</span><span class="fu">stripplot</span>(mi_mice)</span>
+<span id="cb38-225"><a href="#cb38-225" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-226"><a href="#cb38-226" aria-hidden="true" tabindex="-1"></a>mice<span class="sc">::</span><span class="fu">stripplot</span>(mi_mice, depression <span class="sc">~</span> .imp)</span>
+<span id="cb38-227"><a href="#cb38-227" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-228"><a href="#cb38-228" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-229"><a href="#cb38-229" aria-hidden="true" tabindex="-1"></a><span class="fu">## Post-Processing</span></span>
+<span id="cb38-230"><a href="#cb38-230" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-231"><a href="#cb38-231" aria-hidden="true" tabindex="-1"></a><span class="fu">### Modify/Create New Variables</span></span>
+<span id="cb38-232"><a href="#cb38-232" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-235"><a href="#cb38-235" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-236"><a href="#cb38-236" aria-hidden="true" tabindex="-1"></a>mi_mice_long <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">complete</span>( <span class="co"># return the completed (imputed) data</span></span>
+<span id="cb38-237"><a href="#cb38-237" aria-hidden="true" tabindex="-1"></a>  mi_mice,</span>
+<span id="cb38-238"><a href="#cb38-238" aria-hidden="true" tabindex="-1"></a>  <span class="at">action =</span> <span class="st">"long"</span>,</span>
+<span id="cb38-239"><a href="#cb38-239" aria-hidden="true" tabindex="-1"></a>  <span class="at">include =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-240"><a href="#cb38-240" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-241"><a href="#cb38-241" aria-hidden="true" tabindex="-1"></a>mi_mice_long <span class="ot">&lt;-</span> mi_mice_long <span class="sc">|&gt;</span> <span class="co"># long form for mixed-effects modeling</span></span>
+<span id="cb38-242"><a href="#cb38-242" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(ID, .imp) <span class="sc">|&gt;</span></span>
+<span id="cb38-243"><a href="#cb38-243" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
+<span id="cb38-244"><a href="#cb38-244" aria-hidden="true" tabindex="-1"></a>    <span class="at">sexFactor =</span> <span class="fu">factor</span>(sex),</span>
+<span id="cb38-245"><a href="#cb38-245" aria-hidden="true" tabindex="-1"></a>    <span class="at">ageCentered =</span> age <span class="sc">-</span> <span class="fu">min</span>(age, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb38-246"><a href="#cb38-246" aria-hidden="true" tabindex="-1"></a>    <span class="at">ageCenteredSquared =</span> ageCentered <span class="sc">^</span> <span class="dv">2</span>,</span>
+<span id="cb38-247"><a href="#cb38-247" aria-hidden="true" tabindex="-1"></a>    <span class="at">ses_personMean =</span> <span class="fu">mean</span>(ses, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb38-248"><a href="#cb38-248" aria-hidden="true" tabindex="-1"></a>    <span class="at">ses_personMeanCentered =</span> ses <span class="sc">-</span> ses_personMean,</span>
+<span id="cb38-249"><a href="#cb38-249" aria-hidden="true" tabindex="-1"></a>    <span class="at">sleep_personMean =</span> <span class="fu">mean</span>(sleep, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb38-250"><a href="#cb38-250" aria-hidden="true" tabindex="-1"></a>    <span class="at">sleep_personMeanCentered =</span> sleep <span class="sc">-</span> sleep_personMean,</span>
+<span id="cb38-251"><a href="#cb38-251" aria-hidden="true" tabindex="-1"></a>    <span class="at">depression_personMean =</span> <span class="fu">mean</span>(depression, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb38-252"><a href="#cb38-252" aria-hidden="true" tabindex="-1"></a>    <span class="at">depression_personMeanCentered =</span> depression <span class="sc">-</span> depression_personMean,</span>
+<span id="cb38-253"><a href="#cb38-253" aria-hidden="true" tabindex="-1"></a>    <span class="at">anxiety_personMean =</span> <span class="fu">mean</span>(anxiety, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb38-254"><a href="#cb38-254" aria-hidden="true" tabindex="-1"></a>    <span class="at">anxiety_personMeanCentered =</span> anxiety <span class="sc">-</span> anxiety_personMean,</span>
+<span id="cb38-255"><a href="#cb38-255" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb38-256"><a href="#cb38-256" aria-hidden="true" tabindex="-1"></a>  <span class="fu">ungroup</span>()</span>
+<span id="cb38-257"><a href="#cb38-257" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-258"><a href="#cb38-258" aria-hidden="true" tabindex="-1"></a>mi_mice_wide <span class="ot">&lt;-</span> mi_mice_long <span class="sc">|&gt;</span> <span class="co"># wide form for structural equation modeling: widen by time</span></span>
+<span id="cb38-259"><a href="#cb38-259" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(<span class="sc">-</span>.id, <span class="sc">-</span>age, <span class="sc">-</span>ageCentered, <span class="sc">-</span>ageCenteredSquared) <span class="sc">|&gt;</span> <span class="co"># drop time-varying variables</span></span>
+<span id="cb38-260"><a href="#cb38-260" aria-hidden="true" tabindex="-1"></a>  tidyr<span class="sc">::</span><span class="fu">pivot_wider</span>(</span>
+<span id="cb38-261"><a href="#cb38-261" aria-hidden="true" tabindex="-1"></a>    <span class="at">names_from  =</span> timepoint,</span>
+<span id="cb38-262"><a href="#cb38-262" aria-hidden="true" tabindex="-1"></a>    <span class="at">values_from =</span> <span class="fu">c</span>(ses, ses_personMeanCentered, sleep, sleep_personMeanCentered, depression, depression_personMeanCentered, anxiety, anxiety_personMeanCentered)</span>
+<span id="cb38-263"><a href="#cb38-263" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-264"><a href="#cb38-264" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-265"><a href="#cb38-265" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-266"><a href="#cb38-266" aria-hidden="true" tabindex="-1"></a><span class="fu">### Convert to `mids` object</span></span>
+<span id="cb38-267"><a href="#cb38-267" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-270"><a href="#cb38-270" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-271"><a href="#cb38-271" aria-hidden="true" tabindex="-1"></a>mi_mice_long_mids <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">as.mids</span>(mi_mice_long)</span>
+<span id="cb38-272"><a href="#cb38-272" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-273"><a href="#cb38-273" aria-hidden="true" tabindex="-1"></a>mi_mice_wide_mids <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">as.mids</span>(mi_mice_wide)</span>
+<span id="cb38-274"><a href="#cb38-274" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-275"><a href="#cb38-275" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-276"><a href="#cb38-276" aria-hidden="true" tabindex="-1"></a><span class="fu">## Fit Models to Multiple Imputed Data</span></span>
+<span id="cb38-277"><a href="#cb38-277" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-278"><a href="#cb38-278" aria-hidden="true" tabindex="-1"></a><span class="fu">### Mixed-Effects Models</span></span>
+<span id="cb38-279"><a href="#cb38-279" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-280"><a href="#cb38-280" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Fit Model</span></span>
+<span id="cb38-281"><a href="#cb38-281" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-284"><a href="#cb38-284" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-285"><a href="#cb38-285" aria-hidden="true" tabindex="-1"></a>linearGCM_mice <span class="ot">&lt;-</span> <span class="fu">with</span>(</span>
+<span id="cb38-286"><a href="#cb38-286" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> mi_mice_long_mids,</span>
+<span id="cb38-287"><a href="#cb38-287" aria-hidden="true" tabindex="-1"></a>  <span class="at">expr =</span> lmerTest<span class="sc">::</span><span class="fu">lmer</span>(</span>
+<span id="cb38-288"><a href="#cb38-288" aria-hidden="true" tabindex="-1"></a>    <span class="at">formula =</span> depression <span class="sc">~</span> sexFactor <span class="sc">+</span> ageCentered <span class="sc">+</span> sexFactor<span class="sc">:</span>ageCentered <span class="sc">+</span> </span>
+<span id="cb38-289"><a href="#cb38-289" aria-hidden="true" tabindex="-1"></a>      sleep <span class="sc">+</span> sleep<span class="sc">:</span>ageCentered <span class="sc">+</span> sexFactor<span class="sc">:</span>sleep <span class="sc">+</span> sexFactor<span class="sc">:</span>sleep<span class="sc">:</span>ageCentered <span class="sc">+</span> </span>
+<span id="cb38-290"><a href="#cb38-290" aria-hidden="true" tabindex="-1"></a>      (<span class="dv">1</span> <span class="sc">+</span> ageCentered <span class="sc">|</span> ID), <span class="co"># random intercepts and slopes; sex as a fixed-effect predictor of the intercepts and slopes</span></span>
+<span id="cb38-291"><a href="#cb38-291" aria-hidden="true" tabindex="-1"></a>  )</span>
+<span id="cb38-292"><a href="#cb38-292" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb38-293"><a href="#cb38-293" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-294"><a href="#cb38-294" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-295"><a href="#cb38-295" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Model Summary</span></span>
+<span id="cb38-296"><a href="#cb38-296" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-299"><a href="#cb38-299" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-300"><a href="#cb38-300" aria-hidden="true" tabindex="-1"></a>linearGCM_mice</span>
+<span id="cb38-301"><a href="#cb38-301" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-302"><a href="#cb38-302" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-303"><a href="#cb38-303" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> Column label <span class="pp">|</span> Definition                                                          <span class="pp">|</span></span>
+<span id="cb38-304"><a href="#cb38-304" aria-hidden="true" tabindex="-1"></a><span class="pp">|:-------------|:--------------------------------------------------------------------|</span></span>
+<span id="cb38-305"><a href="#cb38-305" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`m`</span>          <span class="pp">|</span> Number of imputations                                               <span class="pp">|</span></span>
+<span id="cb38-306"><a href="#cb38-306" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`estimate`</span>   <span class="pp">|</span> Pooled complete data estimate                                       <span class="pp">|</span></span>
+<span id="cb38-307"><a href="#cb38-307" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`ubar`</span>       <span class="pp">|</span> Within-imputation variance of <span class="in">`estimate`</span>                            <span class="pp">|</span></span>
+<span id="cb38-308"><a href="#cb38-308" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`b`</span>          <span class="pp">|</span> Between-imputation variance of <span class="in">`estimate`</span>                           <span class="pp">|</span></span>
+<span id="cb38-309"><a href="#cb38-309" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`t`</span>          <span class="pp">|</span> Total variance, of <span class="in">`estimate`</span>                                       <span class="pp">|</span></span>
+<span id="cb38-310"><a href="#cb38-310" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`dfcom`</span>      <span class="pp">|</span> Degrees of freedom in complete data                                 <span class="pp">|</span></span>
+<span id="cb38-311"><a href="#cb38-311" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`df`</span>         <span class="pp">|</span> Residual degrees of freedom for hypothesis testing of $t$-statistic <span class="pp">|</span></span>
+<span id="cb38-312"><a href="#cb38-312" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`riv`</span>        <span class="pp">|</span> Relative increase in variance due to nonresponse                    <span class="pp">|</span></span>
+<span id="cb38-313"><a href="#cb38-313" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`lambda`</span>     <span class="pp">|</span> Proportion of total variance due to missingness                     <span class="pp">|</span></span>
+<span id="cb38-314"><a href="#cb38-314" aria-hidden="true" tabindex="-1"></a><span class="pp">|</span> <span class="in">`fmi`</span>        <span class="pp">|</span> Fraction of missing information                                     <span class="pp">|</span></span>
+<span id="cb38-315"><a href="#cb38-315" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-316"><a href="#cb38-316" aria-hidden="true" tabindex="-1"></a>: Elements of pooled object {#tbl-pooledObjects}</span>
+<span id="cb38-317"><a href="#cb38-317" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-320"><a href="#cb38-320" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-321"><a href="#cb38-321" aria-hidden="true" tabindex="-1"></a>linearGCM_mice_pooled <span class="ot">&lt;-</span> mice<span class="sc">::</span><span class="fu">pool</span>(linearGCM_mice)</span>
+<span id="cb38-322"><a href="#cb38-322" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-323"><a href="#cb38-323" aria-hidden="true" tabindex="-1"></a>linearGCM_mice_pooled</span>
+<span id="cb38-324"><a href="#cb38-324" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(linearGCM_mice_pooled)</span>
+<span id="cb38-325"><a href="#cb38-325" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-326"><a href="#cb38-326" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-327"><a href="#cb38-327" aria-hidden="true" tabindex="-1"></a><span class="fu">### Structural Equation Models</span></span>
+<span id="cb38-328"><a href="#cb38-328" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-329"><a href="#cb38-329" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Model Syntax</span></span>
+<span id="cb38-330"><a href="#cb38-330" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-333"><a href="#cb38-333" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-334"><a href="#cb38-334" aria-hidden="true" tabindex="-1"></a>linearGCM_syntax <span class="ot">&lt;-</span> <span class="st">'</span></span>
+<span id="cb38-335"><a href="#cb38-335" aria-hidden="true" tabindex="-1"></a><span class="st">  # Intercept and slope</span></span>
+<span id="cb38-336"><a href="#cb38-336" aria-hidden="true" tabindex="-1"></a><span class="st">  intercept =~ 1*depression_1 + 1*depression_2 + 1*depression_3 + 1*depression_4</span></span>
+<span id="cb38-337"><a href="#cb38-337" aria-hidden="true" tabindex="-1"></a><span class="st">  slope =~ 0*depression_1 + 1*depression_2 + 2*depression_3 + 3*depression_4</span></span>
+<span id="cb38-338"><a href="#cb38-338" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-339"><a href="#cb38-339" aria-hidden="true" tabindex="-1"></a><span class="st">  # Regression paths</span></span>
+<span id="cb38-340"><a href="#cb38-340" aria-hidden="true" tabindex="-1"></a><span class="st">  intercept ~ sexMale</span></span>
+<span id="cb38-341"><a href="#cb38-341" aria-hidden="true" tabindex="-1"></a><span class="st">  slope ~ sexMale</span></span>
+<span id="cb38-342"><a href="#cb38-342" aria-hidden="true" tabindex="-1"></a><span class="st">  </span></span>
+<span id="cb38-343"><a href="#cb38-343" aria-hidden="true" tabindex="-1"></a><span class="st">  # Time-varying covariates</span></span>
+<span id="cb38-344"><a href="#cb38-344" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_1 ~ sleep_1</span></span>
+<span id="cb38-345"><a href="#cb38-345" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_2 ~ sleep_2</span></span>
+<span id="cb38-346"><a href="#cb38-346" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_3 ~ sleep_3</span></span>
+<span id="cb38-347"><a href="#cb38-347" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_4 ~ sleep_4</span></span>
+<span id="cb38-348"><a href="#cb38-348" aria-hidden="true" tabindex="-1"></a><span class="st">  </span></span>
+<span id="cb38-349"><a href="#cb38-349" aria-hidden="true" tabindex="-1"></a><span class="st">  # Constrain observed intercepts to zero</span></span>
+<span id="cb38-350"><a href="#cb38-350" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_1 ~ 0</span></span>
+<span id="cb38-351"><a href="#cb38-351" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_2 ~ 0</span></span>
+<span id="cb38-352"><a href="#cb38-352" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_3 ~ 0</span></span>
+<span id="cb38-353"><a href="#cb38-353" aria-hidden="true" tabindex="-1"></a><span class="st">  depression_4 ~ 0</span></span>
+<span id="cb38-354"><a href="#cb38-354" aria-hidden="true" tabindex="-1"></a><span class="st">  </span></span>
+<span id="cb38-355"><a href="#cb38-355" aria-hidden="true" tabindex="-1"></a><span class="st">  # Estimate mean of intercept and slope</span></span>
+<span id="cb38-356"><a href="#cb38-356" aria-hidden="true" tabindex="-1"></a><span class="st">  intercept ~ 1</span></span>
+<span id="cb38-357"><a href="#cb38-357" aria-hidden="true" tabindex="-1"></a><span class="st">  slope ~ 1</span></span>
+<span id="cb38-358"><a href="#cb38-358" aria-hidden="true" tabindex="-1"></a><span class="st">'</span></span>
+<span id="cb38-359"><a href="#cb38-359" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-360"><a href="#cb38-360" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-361"><a href="#cb38-361" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Fit Model</span></span>
+<span id="cb38-362"><a href="#cb38-362" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-365"><a href="#cb38-365" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-366"><a href="#cb38-366" aria-hidden="true" tabindex="-1"></a>linearGCM_fit_mice <span class="ot">&lt;-</span> lavaan.mi<span class="sc">::</span><span class="fu">sem.mi</span>(</span>
+<span id="cb38-367"><a href="#cb38-367" aria-hidden="true" tabindex="-1"></a>  linearGCM_syntax,</span>
+<span id="cb38-368"><a href="#cb38-368" aria-hidden="true" tabindex="-1"></a>  <span class="at">data =</span> mi_mice_wide_mids,</span>
+<span id="cb38-369"><a href="#cb38-369" aria-hidden="true" tabindex="-1"></a>  <span class="at">missing =</span> <span class="st">"ML"</span>, <span class="co"># FIML</span></span>
+<span id="cb38-370"><a href="#cb38-370" aria-hidden="true" tabindex="-1"></a>  <span class="at">estimator =</span> <span class="st">"MLR"</span>, <span class="co"># Huber-White robust standard errors (for heteroscedasticity and nonnormally distributed residuals)</span></span>
+<span id="cb38-371"><a href="#cb38-371" aria-hidden="true" tabindex="-1"></a>  <span class="at">meanstructure =</span> <span class="cn">TRUE</span> <span class="co"># estimate means/intercepts</span></span>
+<span id="cb38-372"><a href="#cb38-372" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb38-373"><a href="#cb38-373" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
+<span id="cb38-374"><a href="#cb38-374" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-375"><a href="#cb38-375" aria-hidden="true" tabindex="-1"></a><span class="fu">#### Model Summary</span></span>
+<span id="cb38-376"><a href="#cb38-376" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb38-379"><a href="#cb38-379" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb38-380"><a href="#cb38-380" aria-hidden="true" tabindex="-1"></a><span class="fu">summary</span>(</span>
+<span id="cb38-381"><a href="#cb38-381" aria-hidden="true" tabindex="-1"></a>  linearGCM_fit_mice,</span>
+<span id="cb38-382"><a href="#cb38-382" aria-hidden="true" tabindex="-1"></a>  <span class="at">fit_measures =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb38-383"><a href="#cb38-383" aria-hidden="true" tabindex="-1"></a>  <span class="at">standardized =</span> <span class="cn">TRUE</span>,</span>
+<span id="cb38-384"><a href="#cb38-384" aria-hidden="true" tabindex="-1"></a>  <span class="at">rsquare =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb38-385"><a href="#cb38-385" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span>
 </code></pre></div><button title="Copy to Clipboard" class="code-copy-button" data-in-quarto-modal=""><i class="bi"></i></button></div>
 </div></div></div></div></div>
 </div> <!-- /content -->
